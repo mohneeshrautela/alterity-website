@@ -288,6 +288,7 @@ export const POSTS = [
     "datePublished": "2026-11-13",
     "byline": "Alterity team",
     "intro": [
+      "Voice AI pricing in India comes in two shapes: per connected minute or per-seat subscription. At Alterity's public rate of ₹4 per connected minute plus GST - speech-to-text, the language model, the voice, telephony and analytics included - a 10,000-minute month costs ₹40,000 plus GST, with no setup fee and no minimum monthly commitment. The worked numbers follow.",
       "Monthly cost questions deserve monthly arithmetic. At Alterity's public pay-as-you-go rate of ₹4 per connected minute plus GST, the monthly bill is a straight multiplication - once you account for how each call is rounded."
     ],
     "sections": [
