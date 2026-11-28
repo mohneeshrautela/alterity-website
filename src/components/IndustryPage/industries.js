@@ -42,7 +42,7 @@ export const INDUSTRIES = {
     sub: 'Answer distributor, stockist and chemist calls around the clock, follow up on orders, samples and lab reports, and keep patient refill reminders on schedule. Agents carry information and logistics; medical advice stays with your professionals.',
     answer: 'An AI voice agent for pharma and healthcare answers distributor, stockist and chemist calls around the clock and runs outbound follow-ups: order and sample reminders, refill and lab-report calls, appointment reminders and rescheduling, in the caller\'s own language. It shares information and logistics from your approved content; anything that sounds like medical advice, dosing or symptoms transfers to your team.',
     metaTitle: 'Voice AI Agents for Pharma and Healthcare Calls | Alterity',
-    metaDesc: "AI voice agents for distributor and stockist follow-ups, patient refill reminders, lab and diagnostics calls, and order-status lines - in your partners' and patients' languages.",
+    metaDesc: "AI voice agents for distributor and stockist follow-ups, refill reminders, lab-report and order-status calls - in your partners' and patients' languages.",
     reviewed: 'November 2026',
     image: { src: '/images/diagram-pharma.png', alt: 'A pharmacy mortar and pill bottle connected to a ringing telephone.', caption: 'Distribution and patient calls on one line: information and logistics from the agent, anything medical to your professionals.' },
     cards: [
