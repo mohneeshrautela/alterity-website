@@ -123,9 +123,7 @@ export default function PricingComparisonPage() {
         </p>
         <p className="pricing-compare__subtext">
           {CHECKED} This is a selected comparison, not the full market, and not a claim
-          that Alterity is the cheapest. These are headline rates only. What each rate
-          bundles, how time is rounded, and which minimums apply differ per platform,
-          so the numbers are not directly comparable.
+          that Alterity is the cheapest. These are headline rates only.
         </p>
       </div>
 
