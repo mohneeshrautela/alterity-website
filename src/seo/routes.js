@@ -76,4 +76,9 @@ export const FAQ_ROUTES = {
     { q: 'Does moving to an AI voice agent mean changing phone numbers?', a: 'No. The agent can sit behind your current numbers and your existing IVR, so callers keep dialing the numbers they already know. Call types can move from fixed menus to conversation one at a time.' },
     { q: 'What does an AI voice agent cost compared to an IVR?', a: 'Compare cost per completed task, not cost per minute: what each setup costs for a call that actually achieved something. On Alterity the agent costs a flat ₹4 per connected minute plus GST, all-inclusive, with no setup fee and no minimum monthly commitment.' },
   ],
+  '/use-cases/education': [
+    { q: 'How are new enquiries called?', a: 'Through an outbound calling campaign set up during onboarding: you upload your enquiry list, and the agent calls each enquiry with your script. Every call ends with a structured outcome you can review.' },
+    { q: 'Can it answer questions about our courses?', a: 'Yes, from a knowledge base you approve and connect. It is built to answer from your content rather than improvise, and you can set transfer rules for questions it should hand to a counsellor.' },
+    { q: 'What languages can it speak?', a: 'Hindi, English, Hinglish and other major Indian languages, with voices tuned per language.' },
+  ],
 }
