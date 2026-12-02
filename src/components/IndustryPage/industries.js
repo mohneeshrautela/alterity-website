@@ -114,6 +114,7 @@ export const INDUSTRIES = {
     kicker: 'Education',
     heroWord: 'admission enquiry follow-ups',
     hubSummary: 'Call new admission enquiries while they are still warm, and answer course questions around the clock. Qualified leads are routed to your counsellors, and parents are kept informed in the language they speak at home.',
+    answer: 'A fee reminder voice agent calls every parent before and after the fee due date, in their own language, shares the payment link on request, and logs who paid, who promised, and who needs a human call back.',
     sub: 'Call new enquiries while they are still warm, answer course questions around the clock, and keep parents informed, in the language they speak at home.',
     metaTitle: 'Voice AI agents for admission enquiry follow-ups | Alterity',
     metaDesc: 'AI voice agents that call new admission enquiries as they land, answer course questions around the clock, and keep parents informed in the languages families speak.',
