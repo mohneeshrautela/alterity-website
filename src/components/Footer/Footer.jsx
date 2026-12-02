@@ -10,6 +10,7 @@ const NAV_LINKS = [
   { label: 'Pricing comparison', to: '/pricing-comparison' },
   { label: 'Cost Calculator', to: '/calculator' },
   { label: 'Blog', to: '/blog' },
+  { label: 'Languages', to: '/languages' },
 ]
 const USE_CASE_LINKS = [
   { label: 'NBFC and lending', to: '/use-cases/nbfc-lending' },
