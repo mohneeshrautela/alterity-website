@@ -71,4 +71,9 @@ export const FAQ_ROUTES = {
     { q: 'What happens when a caller needs a person?', a: 'The flow transfers the call to your team with the recording and transcript attached, along with whatever the caller has already told the menu or the agent, so your people continue the conversation instead of starting it over.' },
     { q: 'Does it work in regional languages?', a: 'Yes - 11 Indian languages plus English, including Hindi-English switching within the same call, set per campaign. See which languages Alterity agents speak.' },
   ],
+  '/compare/ai-voice-agents-vs-ivr': [
+    { q: 'Can an AI voice agent work with our existing IVR?', a: 'Yes. The IVR keeps answering every call, and specific menu options route to the AI agent for the intents it handles best. Your published numbers stay the same, and anything outside the agent\'s scope follows the paths you set, including straight to your team.' },
+    { q: 'Does moving to an AI voice agent mean changing phone numbers?', a: 'No. The agent can sit behind your current numbers and your existing IVR, so callers keep dialing the numbers they already know. Call types can move from fixed menus to conversation one at a time.' },
+    { q: 'What does an AI voice agent cost compared to an IVR?', a: 'Compare cost per completed task, not cost per minute: what each setup costs for a call that actually achieved something. On Alterity the agent costs a flat ₹4 per connected minute plus GST, all-inclusive, with no setup fee and no minimum monthly commitment.' },
+  ],
 }
