@@ -240,6 +240,12 @@ export const POSTS = [
           {
             "kind": "caption",
             "text": "Source: alterity.io/pricing, verified 12 November 2026."
+          },
+          {
+            "kind": "callout",
+            "text": "Weighing an AI voice agent against your current IVR setup?",
+            "to": "/compare/ai-voice-agents-vs-ivr",
+            "cta": "AI voice agents vs IVR"
           }
         ]
       },
@@ -302,6 +308,12 @@ export const POSTS = [
           {
             "kind": "caption",
             "text": "Source: alterity.io/pricing, verified 12 November 2026."
+          },
+          {
+            "kind": "callout",
+            "text": "Keeping your existing IVR and adding an AI agent behind it?",
+            "to": "/use-cases/ivr-replacement",
+            "cta": "IVR replacement with AI voice agents"
           }
         ]
       },
