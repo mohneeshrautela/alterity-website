@@ -634,7 +634,22 @@ export const COMPARE_PAGES = {
     ],
     "sections": [
       {
-        "heading": "1. What each is good at",
+        "heading": "At a glance",
+        "blocks": [
+          {
+            "kind": "table",
+            "head": ["", "Traditional IVR", "AI voice agent"],
+            "rows": [
+              ["Caller experience", "Fixed menus and keypad input; the caller follows the paths offered", "Open conversation; the caller says what they need in their own words"],
+              ["Languages", "One recorded prompt set per language; each new language means new recordings to maintain", "11 Indian languages plus English, set per campaign, with Hindi-English switching within a call"],
+              ["Cost model", "Per-line licensing, telephony and speech add-ons billed separately", "₹4 per connected minute plus GST, all-inclusive, no setup fee and no minimum monthly commitment"],
+              ["Best use", "High-volume lines with a few known requests and fixed routing", "Varied requests, outbound reminder and renewal calls, tasks that need a conversation"]
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "What is each one good at?",
         "blocks": [
           {
             "kind": "p",
@@ -643,7 +658,7 @@ export const COMPARE_PAGES = {
         ]
       },
       {
-        "heading": "2. The caller experience difference",
+        "heading": "How does the caller experience differ?",
         "blocks": [
           {
             "kind": "p",
@@ -652,7 +667,7 @@ export const COMPARE_PAGES = {
         ]
       },
       {
-        "heading": "3. It is not either/or",
+        "heading": "Can IVR and AI voice agents work together?",
         "blocks": [
           {
             "kind": "p",
@@ -667,7 +682,7 @@ export const COMPARE_PAGES = {
         ]
       },
       {
-        "heading": "4. Comparing costs honestly",
+        "heading": "How do the costs compare?",
         "blocks": [
           {
             "kind": "p",
@@ -676,6 +691,35 @@ export const COMPARE_PAGES = {
           {
             "kind": "caption",
             "text": "Pricing source: alterity.io/pricing, verified 19 November 2026. Try the difference on your own line: start a pilot."
+          }
+        ]
+      },
+      {
+        "heading": "Frequently asked questions",
+        "blocks": [
+          {
+            "kind": "p",
+            "text": "Can an AI voice agent work with our existing IVR?"
+          },
+          {
+            "kind": "p",
+            "text": "Yes. The IVR keeps answering every call, and specific menu options route to the AI agent for the intents it handles best. Your published numbers stay the same, and anything outside the agent's scope follows the paths you set, including straight to your team."
+          },
+          {
+            "kind": "p",
+            "text": "Does moving to an AI voice agent mean changing phone numbers?"
+          },
+          {
+            "kind": "p",
+            "text": "No. The agent can sit behind your current numbers and your existing IVR, so callers keep dialing the numbers they already know. Call types can move from fixed menus to conversation one at a time."
+          },
+          {
+            "kind": "p",
+            "text": "What does an AI voice agent cost compared to an IVR?"
+          },
+          {
+            "kind": "p",
+            "text": "Compare cost per completed task, not cost per minute: what each setup costs for a call that actually achieved something. On Alterity the agent costs a flat ₹4 per connected minute plus GST, all-inclusive, with no setup fee and no minimum monthly commitment."
           }
         ]
       }
