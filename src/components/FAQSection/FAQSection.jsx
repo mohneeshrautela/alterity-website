@@ -110,8 +110,11 @@ const FAQ_ITEMS = [
   {
     id: 'faq-aeo-4',
     question: 'Can Alterity work with our existing IVR instead of replacing it?',
-    answer:
-      'Yes. Your IVR does not need replacing; it needs an exit ramp. Callers who are happy with the menu stay in it, and callers who ask for more are routed to an Alterity agent that handles the conversation end to end, with a handoff to your team when a human should take over. IVR Studio configures the flows, voices and guardrails.',
+    answer: (
+      <>
+        Yes. Your IVR does not need replacing; it needs an exit ramp. Callers who are happy with the menu stay in it, and callers who ask for more are routed to an Alterity agent that handles the conversation end to end, with a handoff to your team when a human should take over. IVR Studio configures the flows, voices and guardrails. See the <Link to="/compare/ai-voice-agents-vs-ivr">AI voice agents vs IVR</Link> comparison and how <Link to="/use-cases/ivr-replacement">IVR replacement with AI voice agents</Link> works in practice.
+      </>
+    ),
   },
 ]
 
