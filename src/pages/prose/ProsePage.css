@@ -170,3 +170,30 @@
   margin-top: 10px;
   text-align: center;
 }
+
+.prose-page__table-wrap {
+  margin: 4px 0 20px;
+  overflow-x: auto;
+}
+
+.prose-page__table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 14px;
+  line-height: 1.6;
+  color: #595959;
+}
+
+.prose-page__table th {
+  text-align: left;
+  font-weight: 600;
+  color: #000000;
+  padding: 10px 12px;
+  border-bottom: 2px solid #1a1a1a;
+}
+
+.prose-page__table td {
+  padding: 10px 12px;
+  border-bottom: 1px solid #e3ddcf;
+  vertical-align: top;
+}
