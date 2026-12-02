@@ -26,6 +26,33 @@ function Block({ block }) {
       </figure>
     )
   }
+  if (block.kind === 'table') {
+    return (
+      <div className="prose-page__table-wrap">
+        <table className="prose-page__table">
+          <thead>
+            <tr>
+              {block.head.map((h, k) => (
+                <th key={k}>{h}</th>
+              ))}
+            </tr>
+          </thead>
+          <tbody>
+            {block.rows.map((row, k) => (
+              <tr key={k}>
+                {row.map((cell, j) => (
+                  <td key={j}>{cell}</td>
+                ))}
+              </tr>
+            ))}
+          </tbody>
+        </table>
+        {block.caption && (
+          <p className="prose-page__caption prose-page__caption--inline">{block.caption}</p>
+        )}
+      </div>
+    )
+  }
   if (block.kind === 'bullets') {
     return (
       <ul className="prose-page__bullets">
