@@ -1,6 +1,6 @@
 export const SITE_URL = 'https://www.alterity.io'
 export const SEO_ROUTES = {
-  '/': { title: 'AI Voice Agents for Business Calls in India | Alterity', description: 'Deploy multilingual AI voice agents for calls, workflows, campaigns, and operational follow-up - 11 Indian languages, IVR Studio, ₹4 per connected minute.', image: '/images/og-home.jpg' },
+  '/': { title: 'Alterity | AI Voice Agents for Business Calls in India', description: 'AI voice agents that call your customers in 11 Indian languages: renewals, reminders, follow-ups. IVR Studio, human handoff, ₹4 per connected minute plus GST.', image: '/images/og-home.jpg' },
   '/product': { title: 'Build, Run and Review AI Voice Agents | Alterity Platform', description: 'Set up agents, campaigns and workflows, review every call recording and transcript, track usage, and connect Zoho, HubSpot or Salesforce.' },
   '/pricing': { title: 'Voice AI Pricing: Rs 4 per Connected Minute + GST | Alterity', description: 'Voice AI pricing: Rs 4 per connected minute plus GST. No setup fee, no minimum monthly commitment. See the full rate card.' },
   '/pricing-comparison': { title: 'AI Voice Agent Pricing in India, Compared (Nov 2026) | Alterity', description: 'Compare public per-minute rates for AI voice agent platforms in India, what each bundles, and billing differences, re-checked 6-8 Nov 2026.' },
