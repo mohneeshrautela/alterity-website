@@ -1,6 +1,148 @@
 // Generated from the reviewed blog plan File (gen 22). datePublished: go-live date.
 export const POSTS = [
   {
+    "slug": "ai-voice-bot-patient-follow-up-calls-healthcare",
+    "related": [
+      {
+        "to": "/blog/appointment-reminder-calls-clinics",
+        "title": "AI Voice Agents for Appointment Reminder Calls in Clinics"
+      },
+      {
+        "to": "/use-cases/pharma-healthcare",
+        "title": "AI Voice Agents for Pharma and Healthcare"
+      }
+    ],
+    "title": "AI Voice Bot Software for Patient Follow-Up Calls in Healthcare",
+    "description": "How clinics use AI voice bots for patient follow-up calls: discharge check-ins, medication and appointment reminders, and feedback, in the patient's language.",
+    "datePublished": "2026-12-07",
+    "byline": "Alterity team",
+    "intro": [
+      "Every discharge summary creates a list of calls: check how the patient is doing, remind them about medication, confirm the follow-up appointment, ask how the visit went. Care teams know these calls matter; they rarely have the hours to make them all. That gap is where follow-up voice bots fit."
+    ],
+    "sections": [
+      {
+        "heading": "1. The follow-up calls that slip",
+        "blocks": [
+          {
+            "kind": "p",
+            "text": "Discharge check-ins within 48 hours, medication and refill reminders, appointment confirmations, post-visit feedback. Each is short, scripted and high-volume - and each is skipped when the front desk is busy. A voice bot makes every one of them, on schedule, without pulling a nurse or coordinator off the floor."
+          }
+        ]
+      },
+      {
+        "heading": "2. What a good follow-up call records",
+        "blocks": [
+          {
+            "kind": "p",
+            "text": "The outcomes matter as much as the conversation: reached or unreachable, instructions understood, a symptom flagged, a callback requested. Every call is recorded and transcribed, and the outcome lands on the patient's record - so the care team reviews a list, not a voicemail box."
+          }
+        ]
+      },
+      {
+        "heading": "3. Where automation fits, and where people stay",
+        "blocks": [
+          {
+            "kind": "p",
+            "text": "The bot runs the scripted layer: reminders, check-ins, feedback. It does not give medical advice. Anything clinical - a reported symptom, a medication question, distress - transfers to your team immediately, with the transcript and everything the patient already said attached."
+          },
+          {
+            "kind": "callout",
+            "text": "Appointment and reminder flows for clinics, with scheduling detail.",
+            "to": "/blog/appointment-reminder-calls-clinics",
+            "cta": "AI voice agents for appointment reminder calls in clinics"
+          }
+        ]
+      },
+      {
+        "heading": "4. In the patient's language",
+        "blocks": [
+          {
+            "kind": "p",
+            "text": "Follow-up fails when the patient cannot follow the call. Alterity agents speak end to end in 11 Indian languages plus English, and follow the caller when they switch between Hindi and English mid-call - set per list, so each patient group hears the language it actually speaks."
+          }
+        ]
+      },
+      {
+        "heading": "5. What to ask a vendor",
+        "blocks": [
+          {
+            "kind": "p",
+            "text": "Can you hear real call recordings in the languages your patients speak? Does every outcome write back automatically? What happens the moment a patient reports a symptom? And what does a month of reminders cost? On Alterity: Rs 4 per connected minute plus GST, no setup fee, no monthly minimum."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "pay-as-you-go-ai-voice-agents-small-business",
+    "related": [
+      {
+        "to": "/pricing",
+        "title": "Voice AI Pricing: Rs 4 per Connected Minute + GST"
+      },
+      {
+        "to": "/buyers-guide",
+        "title": "AI Voice Agents in India: Buyer's Guide"
+      }
+    ],
+    "title": "Pay-as-You-Go AI Voice Agents for Small Business Call Automation",
+    "description": "Pay-as-you-go AI voice agents let a small business automate calls with no setup fee and no monthly minimum. How the billing works, and a first workflow.",
+    "datePublished": "2026-12-07",
+    "byline": "Alterity team",
+    "intro": [
+      "For a small business, the case for call automation is simple: every missed call is a missed customer, and every repeated answer costs a person their time. What usually stops the decision is pricing built for enterprises - subscriptions, seat licenses, monthly minimums. Pay-as-you-go removes that: you pay for the minutes an agent actually talks."
+    ],
+    "sections": [
+      {
+        "heading": "1. The calls a small business cannot staff",
+        "blocks": [
+          {
+            "kind": "p",
+            "text": "A small team answers the calls it can, while it can. The rest arrive during lunch, after closing, or while everyone is already on a call - and most callers do not ring back. The questions themselves are usually routine: hours, prices, order status, appointment slots. Answering them well does not need a senior person; it needs a voice that always picks up."
+          }
+        ]
+      },
+      {
+        "heading": "2. What pay-as-you-go actually means",
+        "blocks": [
+          {
+            "kind": "p",
+            "text": "Pay-as-you-go billing has three parts to verify: no setup fee, no monthly minimum, and fine billing granularity. On Alterity, a call up to 30 seconds bills as 30 seconds, 31 to 60 seconds bills as a full minute, and beyond that billing is per second - so a 40-second confirmation call never costs a full second minute."
+          },
+          {
+            "kind": "p",
+            "text": "The rate is Rs 4 per connected minute plus GST, and it bundles everything: the phone line, speech-to-text, the language model, the voice and the analytics dashboard. A month of 1,000 billable minutes costs Rs 4,000 plus GST. No contract, no minimum monthly commitment - a quiet month costs less, automatically."
+          },
+          {
+            "kind": "callout",
+            "text": "The full rate card, with the rounding steps and worked monthly volumes.",
+            "to": "/pricing",
+            "cta": "Voice AI pricing"
+          }
+        ]
+      },
+      {
+        "heading": "3. What a first workflow looks like",
+        "blocks": [
+          {
+            "kind": "p",
+            "text": "Start with one line and one intent: the after-hours call, or the question your team answers twenty times a day. The agent answers on the first ring, handles the routine end to end, and hands anything unusual to your team with the transcript attached. Every call is recorded and searchable, so you can hear exactly what customers ask before you widen the scope."
+          }
+        ]
+      },
+      {
+        "heading": "4. What to ask a vendor",
+        "blocks": [
+          {
+            "kind": "p",
+            "text": "Can you hear real call recordings before you pay anything? Is there a monthly minimum, and what is the billing step - per second or rounded up? Does the agent speak your customers' languages end to end? Alterity's answers: yes on a pilot, no minimum, per-second beyond the first minute, and calls end to end in 11 Indian languages plus English."
+          }
+        ]
+      }
+    ]
+  }
+,
+  {
     "slug": "ai-voice-agent-vs-telecaller-cost-india",
     "related": [
       {
