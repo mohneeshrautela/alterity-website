@@ -43,6 +43,8 @@
 - https://www.alterity.io/blog/nbfc-collections-calls-explained
 - https://www.alterity.io/blog/appointment-reminder-calls-clinics
 - https://www.alterity.io/blog/education-fee-admissions-calling
+- https://www.alterity.io/blog/pay-as-you-go-ai-voice-agents-small-business
+- https://www.alterity.io/blog/ai-voice-bot-patient-follow-up-calls-healthcare
 
 ## Company
 - Alterity is a brand under Alterity Labs Pvt Ltd, Mumbai, India.
