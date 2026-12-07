@@ -1,7 +1,7 @@
 import ProsePage from './ProsePage'
 
 // Approved text from the AEO drafts File (approved by Vasu 27-28 Nov 2026). Do not edit copy without re-approval.
-const OPENING = 'Choosing an AI voice agent platform in India comes down to four things: telephony that works on Indian numbers from day one, responses fast enough that callers stay on the line, real support for the languages your customers speak, and pricing that stays predictable at any volume. This guide walks through each one, the questions to ask every vendor, and where Alterity stands on it.'
+const OPENING = 'The best AI voice agent platforms for Indian business calls do four things well: they bundle Indian telephony, respond in under half a second, speak the languages your customers actually use end to end, and charge a transparent per-minute rate. This guide walks through each one, the questions to ask every vendor, and where Alterity stands.'
 
 const SECTIONS = [
   {
@@ -71,7 +71,7 @@ export default function BuyersGuidePage() {
   return (
     <ProsePage
       kicker="Buyer's guide"
-      title="AI voice agents in India (2026): buyer's guide"
+      title="AI voice agents for Indian business calls: the 2026 buyer's guide"
       intro={[OPENING]}
       sections={[
         ...sections,
