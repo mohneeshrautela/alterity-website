@@ -602,6 +602,10 @@ export const USECASE_PROSE = {
           {
             "kind": "p",
             "text": "Does it work in regional languages? Yes - 11 Indian languages plus English, including Hindi-English switching within the same call, set per campaign. See which languages Alterity agents speak."
+          },
+          {
+            "kind": "p",
+            "text": "How do I move from a press-1 IVR phone tree to a natural language voice bot? You do not have to replace the whole tree at once. Keep the menus that work, and route the intents that need conversation to an AI voice agent on the same number. Call types move one at a time, and menus and AI run together indefinitely."
           }
         ]
       }
