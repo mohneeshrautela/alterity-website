@@ -49,6 +49,7 @@ export const FAQ_ROUTES = {
     { q: 'How much does an AI voice agent cost in India?', a: 'Alterity charges Rs 4 per connected minute plus GST, with no setup fee and no minimum monthly commitment. A call up to 30 seconds bills as 30 seconds, 31 to 60 seconds bills as a full minute, and beyond that billing is per second, so short reminder calls cost only the seconds they use.' },
     { q: 'Can AI voice agents handle calls in regional Indian languages?', a: 'Yes. Alterity agents call end to end in 11 Indian languages, including Hindi, Bengali, Tamil, Telugu, Kannada, Malayalam, Marathi, Gujarati, Punjabi, Odia and Urdu, plus English and other mainstream foreign languages. They understand speech in all 22 scheduled Indian languages and follow the caller when they switch between Hindi and English within the same call.' },
     { q: 'How do I move from a press-1 IVR to a conversational voice bot?', a: "You do not have to replace your IVR in one step. Keep the menu for the callers it serves, and route callers who ask for more to an AI agent that handles the conversation end to end. Alterity's IVR Studio configures these flows, voices and guardrails, and hands off to your team with context when a human should take over." },
+    { q: 'Which voice AI vendors offer on-premise or India data residency?', a: 'Ask where call recordings and transcripts are stored and processed. Alterity prioritizes Indian data residency for call data.' },
   ],
   '/': [
     { q: 'What should I look for in an AI voice agent platform for Indian business calls?', a: 'Three things decide most deployments: local telephony that works out of the box, responses fast enough that callers stay on the line, and real support for the languages your customers speak. Alterity bundles all three in one platform: Indian telephony, sub-400 ms responses, and end-to-end calling in 11 Indian languages plus English, at ₹4 per connected minute plus GST with no setup fee or monthly minimum.' },
@@ -57,10 +58,23 @@ export const FAQ_ROUTES = {
     { q: 'Can Alterity work with our existing IVR instead of replacing it?', a: 'Yes. Your IVR does not need replacing; it needs an exit ramp. Callers who are happy with the menu stay in it, and callers who ask for more are routed to an Alterity agent that handles the conversation end to end, with a handoff to your team when a human should take over. IVR Studio configures the flows, voices and guardrails.' },
   ],
   '/use-cases/insurance-premium-renewal-reminders': [
+    { q: 'How can insurers use voice AI for premium renewal reminders?', a: 'The agent calls policyholders before the due date, confirms renewal intent, collects updated details, and hands payment or complex cases to your team with the transcript attached. Every call is recorded and written back with its outcome, so the renewal list updates itself.' },
     { q: 'Can it explain policy terms or coverage?', a: 'It answers from your approved knowledge base. Questions beyond approved wording are handed to your team, and the full call stays on record.' },
     { q: 'How is a voice agent different from renewal reminder software?', a: 'Reminder software sends notifications. A voice agent holds the conversation: it calls each policyholder, answers questions from your approved knowledge base, takes payment intent on the call, and hands over to your team when needed, with every call on record.' },
     { q: 'How does the grace-period cadence work?', a: 'You set the windows: reminders before the due date, on it, during the grace period, and revival calls after lapse. The dialer calls inside the hours you set, and intent is captured as structured fields per call.' },
     { q: 'Does it work in regional languages?', a: 'Yes - 11 Indian languages plus English, including Hindi-English switching within the same call, set per campaign. See which languages Alterity agents speak.' },
+  ],
+  '/use-cases/nbfc-collections': [
+    { q: 'Which AI voice bot handles collections in Hinglish without sounding robotic?', a: 'Judge it on real call recordings, not demos. Alterity agents call end to end in 11 Indian languages plus English and follow the borrower when they switch between Hindi and English mid-call, with sub-400 ms responses so the conversation keeps its natural pace.' },
+  ],
+  '/use-cases/ivr-ai-handoff': [
+    { q: 'How do I migrate an existing IVR script to an AI voice platform?', a: 'You do not have to replace the IVR in one step. Keep the menu for the callers it serves and move one intent at a time to the agent; IVR Studio maps each menu option to a flow, with handoff to your team when a human should take over.' },
+  ],
+  '/pricing': [
+    { q: 'How much does an AI voice calling agent cost per minute in India?', a: 'Alterity bills ₹4 per connected minute plus GST, with no setup fee and no monthly minimum. A call up to 30 seconds bills as 30 seconds, 31 to 60 seconds bills as a full minute, and beyond that billing is per second.' },
+  ],
+  '/blog/ai-voice-agent-vs-telecaller-cost-india': [
+    { q: 'What does an AI voice agent cost per hour of calls compared to a human agent?', a: 'An hour of AI calling is 60 connected minutes: ₹240 plus GST on Alterity\'s rate. A staffed telecaller hour costs more once salary, seat and telephony are included, and the AI hour comes with recordings and outcomes written back automatically.' },
   ],
   '/use-cases/pharma-healthcare': [
     { q: 'Does the agent give medical advice?', a: 'Agents are configured for logistics and information from your approved content. Transfer rules send anything that sounds like advice, dosing or symptoms to your team, and we set that boundary up with you during the pilot.' },
