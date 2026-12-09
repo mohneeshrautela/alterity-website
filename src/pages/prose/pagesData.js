@@ -75,6 +75,15 @@ export const USECASE_PROSE = {
             "text": "CRM integrations confirmed by the Alterity team, November 2026. See it on your portfolio: start a pilot."
           }
         ]
+      },
+      {
+        "heading": "Asked before a pilot",
+        "blocks": [
+          {
+            "kind": "p",
+            "text": "Which AI voice bot handles collections in Hinglish without sounding robotic? Judge it on real call recordings, not demos. Alterity agents call end to end in 11 Indian languages plus English and follow the borrower when they switch between Hindi and English mid-call, with sub-400 ms responses so the conversation keeps its natural pace."
+          }
+        ]
       }
     ]
   },
@@ -292,6 +301,15 @@ export const USECASE_PROSE = {
             "text": "Pricing source: alterity.io/pricing, verified 12 November 2026. See the agent on your own call flows: start a pilot."
           }
         ]
+      },
+      {
+        "heading": "Asked before a pilot",
+        "blocks": [
+          {
+            "kind": "p",
+            "text": "How do I migrate an existing IVR script to an AI voice platform? You do not have to replace the IVR in one step. Keep the menu for the callers it serves and move one intent at a time to the agent; IVR Studio maps each menu option to a flow, with handoff to your team when a human should take over."
+          }
+        ]
       }
     ]
   },
@@ -485,6 +503,10 @@ export const USECASE_PROSE = {
           {
             "kind": "p",
             "text": "Does it work in regional languages? Yes - 11 Indian languages plus English, including Hindi-English switching within the same call, set per campaign. See which languages Alterity agents speak."
+          },
+          {
+            "kind": "p",
+            "text": "How can insurers use voice AI for premium renewal reminders? The agent calls policyholders before the due date, confirms renewal intent, collects updated details, and hands payment or complex cases to your team with the transcript attached. Every call is recorded and written back with its outcome, so the renewal list updates itself."
           }
         ]
       }
