@@ -55,6 +55,10 @@ export const BUYERS_GUIDE_FAQ = [
     q: 'How do I move from a press-1 IVR to a conversational voice bot?',
     a: 'You do not have to replace your IVR in one step. Keep the menu for the callers it serves, and route callers who ask for more to an AI agent that handles the conversation end to end. Alterity\'s IVR Studio configures these flows, voices and guardrails, and hands off to your team with context when a human should take over.',
   },
+  {
+    q: 'Which voice AI vendors offer on-premise or India data residency?',
+    a: 'Ask where call recordings and transcripts are stored and processed. Alterity prioritizes Indian data residency for call data.',
+  },
 ]
 
 export default function BuyersGuidePage() {
