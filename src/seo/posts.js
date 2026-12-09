@@ -239,6 +239,15 @@ export const POSTS = [
             "text": "Then run a pilot and replace the estimates with measured numbers. The companion article below is the evaluation method."
           }
         ]
+      },
+      {
+        "heading": "Common questions",
+        "blocks": [
+          {
+            "kind": "p",
+            "text": "What does an AI voice agent cost per hour of calls compared to a human agent? An hour of AI calling is 60 connected minutes: Rs 240 plus GST on Alterity's rate. A staffed telecaller hour costs more once salary, seat and telephony are included, and the AI hour comes with recordings and outcomes written back automatically."
+          }
+        ]
       }
     ]
   },
