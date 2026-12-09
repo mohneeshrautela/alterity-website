@@ -48,6 +48,13 @@ const PRICING_FAQ_ITEMS = [
     answer:
       "Alterity charges a flat ₹4 per connected minute plus GST, with no setup fee and no minimum - speech-to-text, the language model, the voice, telephony and analytics are bundled. Billing works in steps: a call of up to 30 seconds is billed as 30 seconds, a call longer than 30 seconds and up to 60 seconds is billed as one minute, and beyond one minute you pay per second. Any answered call counts as connected, including short pickups and answering machines. For example, a 20-second call bills 30 seconds (₹2), a 45-second call bills one minute (₹4), and a 90-second call bills 90 seconds (₹6) - all plus GST. A month with 10,000 billable minutes, after this per-call rounding, costs ₹40,000 plus GST.",
   },
+
+  {
+    id: 'pricing-faq-8',
+    question: 'How much does an AI voice calling agent cost per minute in India?',
+    answer:
+      'Alterity bills ₹4 per connected minute plus GST, with no setup fee and no monthly minimum. A call up to 30 seconds bills as 30 seconds, 31 to 60 seconds bills as a full minute, and beyond that billing is per second.',
+  },
 ]
 
 export default function PricingPage() {
