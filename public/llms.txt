@@ -28,6 +28,7 @@
 - COD confirmation: https://www.alterity.io/use-cases/cod-confirmation
 - Multilingual outbound: https://www.alterity.io/use-cases/multilingual-outbound
 - E-commerce and retail: https://www.alterity.io/use-cases/ecommerce-retail
+- Real estate: https://www.alterity.io/use-cases/real-estate
 
 ## Comparisons
 - AI voice agents vs IVR: https://www.alterity.io/compare/ai-voice-agents-vs-ivr
