@@ -19,6 +19,7 @@ const USE_CASES = [
   { label: 'Education', desc: 'Admissions, fees and parent outreach', to: '/use-cases/education' },
   { label: 'Insurance', desc: 'Renewals, claims and premium reminders', to: '/use-cases/insurance' },
   { label: 'E-commerce and retail', desc: 'COD confirmation, returns and order support', to: '/use-cases/ecommerce-retail' },
+  { label: 'Real estate', desc: 'Project launches, buyer enquiries and site visits', to: '/use-cases/real-estate' },
 ]
 
 export default function Navbar({ onOpenContact }) {
