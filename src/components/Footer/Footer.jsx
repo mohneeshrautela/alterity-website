@@ -19,6 +19,7 @@ const USE_CASE_LINKS = [
   { label: 'Education', to: '/use-cases/education' },
   { label: 'Insurance', to: '/use-cases/insurance' },
   { label: 'E-commerce and retail', to: '/use-cases/ecommerce-retail' },
+  { label: 'Real estate', to: '/use-cases/real-estate' },
 ]
 const LEGAL_LINKS = [
   { label: 'Terms', to: '/terms' },
