@@ -11,7 +11,7 @@ export const SEO_ROUTES = {
   '/terms': { title: 'Terms of Use | Alterity', description: 'Read the terms that govern access to and use of Alterity services.' },
   '/contact': { title: 'Contact Alterity', description: 'Contact Alterity Labs Pvt Ltd about AI voice agents, pricing, onboarding, and support.' },
   '/calculator': { title: 'Voice Operations Cost Calculator | Alterity', description: 'Estimate the operational cost of missed calls and manual voice workflows.' },
-  '/use-cases': { title: 'Voice AI Use Cases by Industry | Alterity', description: 'See how Alterity voice AI agents run collections, delivery confirmation, admissions, renewals, COD confirmation and distributor support calls.' },
+  '/use-cases': { title: 'Voice AI Use Cases by Industry | Alterity', description: 'See how Alterity voice AI agents run collections, delivery confirmation, admissions, renewals, COD confirmation, distributor support and property launch calls.' },
   '/use-cases/nbfc-lending': { title: 'Voice AI agents for NBFC collections | Alterity', description: 'AI voice agents for EMI reminders, due-day calls and promise-to-pay follow-ups, with calling windows, consistent scripts and complete call records.' },
   '/use-cases/pharma-healthcare': { title: 'Voice AI Agents for Pharma and Healthcare Calls | Alterity', description: 'Refill reminders, stockist follow-ups and lab-report calls in 11 Indian languages, with every outcome logged. ₹4 per connected minute plus GST.' },
   '/use-cases/logistics': { title: 'Voice AI agents for delivery confirmation | Alterity', description: 'AI voice agents for COD and slot confirmations, NDR follow-ups and shipment-status support, wired into your systems through webhooks.' },
@@ -40,6 +40,7 @@ export const SEO_ROUTES = {
   '/buyers-guide': { title: 'Best AI Voice Agent Platforms for Indian Business Calls | Alterity', description: 'How to judge AI voice agent platforms for Indian business calls: Indian telephony, sub-400 ms responses, 11 Indian languages plus English, Rs 4 a minute + GST.' },
   '/compare/voice-vs-sms-whatsapp-payment-reminders': { title: 'Voice Calls vs SMS and WhatsApp for Payment Reminders | Alterity', description: 'SMS, WhatsApp or a voice call for payment reminders? Where each channel works, why teams combine them, and what AI voice reminders cost.' },
   '/use-cases/ecommerce-retail': { title: 'Voice AI agents for COD order confirmation | Alterity', description: 'AI voice agents for COD order confirmation, delivery rescheduling, returns intake and order-status support, connected to your store systems.' },
+  '/use-cases/real-estate': { title: 'AI Voice Agents for Real Estate Launches and Enquiries | Alterity', description: 'How real estate teams use AI voice agents for launch campaigns, buyer enquiry calls and form-fill screening, with site-visit confirmations and logged outcomes.' },
 }
 export const publicRoutes = Object.keys(SEO_ROUTES)
 
@@ -97,5 +98,12 @@ export const FAQ_ROUTES = {
     { q: 'How are new enquiries called?', a: 'Through an outbound calling campaign set up during onboarding: you upload your enquiry list, and the agent calls each enquiry with your script. Every call ends with a structured outcome you can review.' },
     { q: 'Can it answer questions about our courses?', a: 'Yes, from a knowledge base you approve and connect. It is built to answer from your content rather than improvise, and you can set transfer rules for questions it should hand to a counsellor.' },
     { q: 'What languages can it speak?', a: 'Hindi, English, Hinglish and other major Indian languages, with voices tuned per language.' },
+  ],
+  '/use-cases/real-estate': [
+    { q: 'What does an AI voice agent do for a real estate launch?', a: 'It calls the enquiries a launch generates as they arrive. The agent confirms the buyer is genuine, finds out which configuration and budget they are looking at, answers the first questions from your approved project content, and marks the lead ready for a salesperson. Buyers who are not ready yet get a follow-up call later instead of dropping out of the funnel.' },
+    { q: 'How does form-fill screening work?', a: 'A web form, portal lead or ad response triggers an outbound call. The agent confirms the enquiry is genuine and captures the fields your team screens on - budget, locality, timeline, configuration - as structured outcomes on the lead. Your salespeople then start with buyers who have already answered those questions.' },
+    { q: 'Can it answer questions about inventory, price and site visits?', a: 'It answers from the project content you approve and connect: inventory, configurations, price bands, location, amenities and site-visit timings. Anything outside that scope - a price negotiation, a booking, a legal question about the agreement - transfers to your team with the recording and transcript attached.' },
+    { q: 'Does it work in regional languages?', a: 'Yes. Agents call end to end in 11 Indian languages - Hindi, Bengali, Tamil, Telugu, Kannada, Malayalam, Marathi, Gujarati, Punjabi, Odia and Urdu - plus English, and follow the caller when they switch between Hindi and English within the same call. Language is set per campaign.' },
+    { q: 'How do outcomes reach our CRM?', a: 'Call outcomes are delivered as structured fields over webhooks, and Alterity integrates with Zoho, HubSpot and Salesforce, so lead status stays current without anyone re-keying it.' },
   ],
 }
