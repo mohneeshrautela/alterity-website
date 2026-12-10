@@ -15,7 +15,7 @@ export default function UseCasesIndex() {
       <div className="ind-hero">
         <span className="ind-kicker">Use cases</span>
         <h1 className="ind-h1">Voice AI agents for <span className="ind-u">your industry</span></h1>
-        <p className="ind-sub">Alterity runs voice AI agents for six sectors: lending, pharma and healthcare, logistics, education, insurance, and e-commerce and retail. Pick your industry to see the workflows it runs, what gets set up with you in a pilot, and what it costs.</p>
+        <p className="ind-sub">Alterity runs voice AI agents for seven sectors: lending, pharma and healthcare, logistics, education, insurance, e-commerce and retail, and real estate. Pick your industry to see the workflows it runs, what gets set up with you in a pilot, and what it costs.</p>
       </div>
       <section className="ind-sect">
         <div className="ind-grid">
