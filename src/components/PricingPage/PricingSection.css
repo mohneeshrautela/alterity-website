@@ -229,6 +229,15 @@
   color: #3d43e0;
 }
 
+.plan-card__option-rate {
+  font-variant-numeric: tabular-nums;
+  color: var(--text-muted);
+}
+
+.plan-card__option.is-selected .plan-card__option-rate {
+  color: #3d43e0;
+}
+
 
 
 .plan-card__price {

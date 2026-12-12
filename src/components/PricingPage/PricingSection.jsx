@@ -2,7 +2,7 @@ import { useEffect, useRef, useState } from 'react'
 import { Check, ChevronDown } from 'lucide-react'
 import { AnimatePresence, motion } from 'motion/react'
 import TimelineContent from '../ui/TimelineContent'
-import { PRICE_PER_MINUTE, VOLUME_RANGES, formatRate } from '../../lib/pricing'
+import { VOLUME_TIERS, formatRate } from '../../lib/pricing'
 import './PricingSection.css'
 
 const PLANS = [
@@ -80,7 +80,7 @@ function RollingPrice({ value }) {
 function RangeSelect({ value, onChange }) {
   const [open, setOpen] = useState(false)
   const rootRef = useRef(null)
-  const range = VOLUME_RANGES.find((entry) => entry.id === value) || VOLUME_RANGES[0]
+  const tier = VOLUME_TIERS.find((entry) => entry.id === value) || VOLUME_TIERS[0]
 
   useEffect(() => {
     if (!open) return undefined
@@ -105,10 +105,10 @@ function RangeSelect({ value, onChange }) {
         className="plan-card__select-btn"
         aria-haspopup="listbox"
         aria-expanded={open}
-        aria-label={`Monthly connected minutes: ${range.label}`}
+        aria-label={`Monthly connected minutes: ${tier.label}`}
         onClick={() => setOpen((current) => !current)}
       >
-        <span>{range.label}</span>
+        <span>{tier.label}</span>
         <ChevronDown size={16} strokeWidth={2} className={`plan-card__select-chevron${open ? ' is-open' : ''}`} />
       </button>
 
@@ -122,7 +122,7 @@ function RangeSelect({ value, onChange }) {
             exit={{ opacity: 0, y: -6 }}
             transition={{ duration: 0.16, ease: 'easeOut' }}
           >
-            {VOLUME_RANGES.map((entry) => (
+            {VOLUME_TIERS.map((entry) => (
               <li key={entry.id} role="option" aria-selected={entry.id === value}>
                 <button
                   type="button"
@@ -133,6 +133,7 @@ function RangeSelect({ value, onChange }) {
                   }}
                 >
                   <span>{entry.label}</span>
+                  <span className="plan-card__option-rate">₹{formatRate(entry.rate)}</span>
                 </button>
               </li>
             ))}
@@ -148,7 +149,8 @@ function handleTalkToSales() {
 }
 
 export default function PricingSection() {
-  const [rangeId, setRangeId] = useState(VOLUME_RANGES[0].id)
+  const [tierId, setTierId] = useState(VOLUME_TIERS[0].id)
+  const tier = VOLUME_TIERS.find((entry) => entry.id === tierId) || VOLUME_TIERS[0]
 
   return (
     <section className="pricing-section2">
@@ -194,7 +196,7 @@ export default function PricingSection() {
                 {plan.key === 'payg' ? (
                   <>
                     <span className="plan-card__currency">₹</span>
-                    <RollingPrice value={formatRate(PRICE_PER_MINUTE)} />
+                    <RollingPrice value={formatRate(tier.rate)} />
                     <span className="plan-card__unit">/min</span>
                   </>
                 ) : (
@@ -205,7 +207,7 @@ export default function PricingSection() {
               {plan.key === 'payg' && (
                 <div className="plan-card__band">
                   <span className="plan-card__band-label">Monthly connected minutes</span>
-                  <RangeSelect value={rangeId} onChange={setRangeId} />
+                  <RangeSelect value={tierId} onChange={setTierId} />
                 </div>
               )}
 
