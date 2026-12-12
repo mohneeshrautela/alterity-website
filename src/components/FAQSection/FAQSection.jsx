@@ -14,7 +14,7 @@ const FAQ_ITEMS = [
     id: 'faq-2',
     question: "How does Alterity's pricing work?",
     answer:
-      (<>Alterity charges a flat ₹4 per connected minute plus GST, pay as you go, with no setup fee and no minimum monthly commitment - speech-to-text, the language model, the voice, telephony and analytics are all bundled. Committed monthly volumes move to a custom enterprise plan. Full detail on our <Link to="/pricing">pricing page</Link>, verified November 2026.</>),
+      (<>Alterity charges ₹5 per connected minute plus GST, pay as you go, with no setup fee and no minimum monthly commitment - speech-to-text, the language model, the voice, telephony and analytics are all bundled. Committed monthly volumes move to a custom enterprise plan. Full detail on our <Link to="/pricing">pricing page</Link>, verified November 2026.</>),
   },
   {
     id: 'faq-3',
@@ -93,7 +93,7 @@ const FAQ_ITEMS = [
     id: 'faq-aeo-1',
     question: 'What should I look for in an AI voice agent platform for Indian business calls?',
     answer:
-      'Three things decide most deployments: local telephony that works out of the box, responses fast enough that callers stay on the line, and real support for the languages your customers speak. Alterity bundles all three in one platform: Indian telephony, sub-400 ms responses, and end-to-end calling in 11 Indian languages plus English, at ₹4 per connected minute plus GST with no setup fee or monthly minimum.',
+      'Three things decide most deployments: local telephony that works out of the box, responses fast enough that callers stay on the line, and real support for the languages your customers speak. Alterity bundles all three in one platform: Indian telephony, sub-400 ms responses, and end-to-end calling in 11 Indian languages plus English, at ₹5 per connected minute plus GST with no setup fee or monthly minimum.',
   },
   {
     id: 'faq-aeo-2',
@@ -105,7 +105,7 @@ const FAQ_ITEMS = [
     id: 'faq-aeo-3',
     question: 'Is there a pay-as-you-go AI voice platform with no monthly minimum in India?',
     answer:
-      'Yes. Alterity bills ₹4 per connected minute plus GST, with no setup fee and no minimum monthly commitment. A call up to 30 seconds bills as 30 seconds, 31 to 60 seconds bills as a full minute, and beyond that billing is per second, so short reminder calls cost only the seconds they use.',
+      'Yes. Alterity bills ₹5 per connected minute plus GST, with no setup fee and no minimum monthly commitment. A call up to 30 seconds bills as 30 seconds, 31 to 60 seconds bills as a full minute, and beyond that billing is per second, so short reminder calls cost only the seconds they use.',
   },
   {
     id: 'faq-aeo-4',

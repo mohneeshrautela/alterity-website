@@ -1,6 +1,8 @@
-import { useRef } from 'react'
-import { Check } from 'lucide-react'
+import { useEffect, useRef, useState } from 'react'
+import { Check, ChevronDown } from 'lucide-react'
+import { AnimatePresence, motion } from 'motion/react'
 import TimelineContent from '../ui/TimelineContent'
+import { PRICE_PER_MINUTE, VOLUME_RANGES, formatRate } from '../../lib/pricing'
 import './PricingSection.css'
 
 const PLANS = [
@@ -9,8 +11,7 @@ const PLANS = [
     name: 'Pay as you go',
     badge: 'Flexible',
     description:
-      'The full stack — STT, TTS, LLM reasoning, telephony, and analytics — bundled into one flat rate per minute. No setup fee.',
-    price: 4,
+      'The full stack — STT, TTS, LLM reasoning, telephony, and analytics — bundled into one per-minute rate. No setup fee.',
     features: [
       'Pay only for connected minutes',
       'Full platform: STT, TTS, LLM, telephony & analytics',
@@ -24,7 +25,6 @@ const PLANS = [
     key: 'enterprise',
     name: 'Enterprise plan',
     description: 'Platform controls, analytics, integrations, and private deployment options for teams running voice AI at scale.',
-    price: null,
     features: [
       'Custom usage pricing for your call volume',
       'Advanced platform controls and analytics',
@@ -36,15 +36,122 @@ const PLANS = [
   },
 ]
 
+const DIGITS = [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+
+// One digit of the odometer: a column of 0-9 that springs to the new digit.
+function RollingDigit({ digit }) {
+  return (
+    <span className="roll-digit" aria-hidden="true">
+      <motion.span
+        className="roll-digit__col"
+        initial={false}
+        animate={{ y: `-${digit * 1.25}em` }}
+        transition={{ type: 'spring', stiffness: 170, damping: 22, mass: 0.6 }}
+      >
+        {DIGITS.map((n) => (
+          <span className="roll-digit__n" key={n}>
+            {n}
+          </span>
+        ))}
+      </motion.span>
+    </span>
+  )
+}
+
+function RollingPrice({ value }) {
+  return (
+    <span className="plan-card__amount roll-price">
+      <span className="sr-only">{value}</span>
+      <span className="roll-price__digits" aria-hidden="true">
+        {value.split('').map((char, index) =>
+          /\d/.test(char) ? (
+            <RollingDigit key={index} digit={Number(char)} />
+          ) : (
+            <span className="roll-price__sep" key={index}>
+              {char}
+            </span>
+          )
+        )}
+      </span>
+    </span>
+  )
+}
+
+function RangeSelect({ value, onChange }) {
+  const [open, setOpen] = useState(false)
+  const rootRef = useRef(null)
+  const range = VOLUME_RANGES.find((entry) => entry.id === value) || VOLUME_RANGES[0]
+
+  useEffect(() => {
+    if (!open) return undefined
+    const onPointerDown = (event) => {
+      if (rootRef.current && !rootRef.current.contains(event.target)) setOpen(false)
+    }
+    const onKeyDown = (event) => {
+      if (event.key === 'Escape') setOpen(false)
+    }
+    document.addEventListener('mousedown', onPointerDown)
+    document.addEventListener('keydown', onKeyDown)
+    return () => {
+      document.removeEventListener('mousedown', onPointerDown)
+      document.removeEventListener('keydown', onKeyDown)
+    }
+  }, [open])
+
+  return (
+    <div className="plan-card__select" ref={rootRef}>
+      <button
+        type="button"
+        className="plan-card__select-btn"
+        aria-haspopup="listbox"
+        aria-expanded={open}
+        aria-label={`Monthly connected minutes: ${range.label}`}
+        onClick={() => setOpen((current) => !current)}
+      >
+        <span>{range.label}</span>
+        <ChevronDown size={16} strokeWidth={2} className={`plan-card__select-chevron${open ? ' is-open' : ''}`} />
+      </button>
+
+      <AnimatePresence>
+        {open && (
+          <motion.ul
+            className="plan-card__menu"
+            role="listbox"
+            initial={{ opacity: 0, y: -6 }}
+            animate={{ opacity: 1, y: 0 }}
+            exit={{ opacity: 0, y: -6 }}
+            transition={{ duration: 0.16, ease: 'easeOut' }}
+          >
+            {VOLUME_RANGES.map((entry) => (
+              <li key={entry.id} role="option" aria-selected={entry.id === value}>
+                <button
+                  type="button"
+                  className={`plan-card__option${entry.id === value ? ' is-selected' : ''}`}
+                  onClick={() => {
+                    onChange(entry.id)
+                    setOpen(false)
+                  }}
+                >
+                  <span>{entry.label}</span>
+                </button>
+              </li>
+            ))}
+          </motion.ul>
+        )}
+      </AnimatePresence>
+    </div>
+  )
+}
+
 function handleTalkToSales() {
   window.dispatchEvent(new CustomEvent('open-contact-modal'))
 }
 
 export default function PricingSection() {
-  const pricingRef = useRef(null)
+  const [rangeId, setRangeId] = useState(VOLUME_RANGES[0].id)
 
   return (
-    <section className="pricing-section2" ref={pricingRef}>
+    <section className="pricing-section2">
       <div className="pricing-section2__glow" aria-hidden="true" />
 
       <div className="pricing-section2__head">
@@ -53,7 +160,7 @@ export default function PricingSection() {
           animationNum={0}
           className="pricing-section2__heading"
         >
-          One rate per minute,{' '}
+          Per-minute pricing,{' '}
           <TimelineContent
             as="span"
             animationNum={1}
@@ -84,16 +191,23 @@ export default function PricingSection() {
               <p className="plan-card__description">{plan.description}</p>
 
               <div className="plan-card__price">
-                {plan.price != null ? (
+                {plan.key === 'payg' ? (
                   <>
                     <span className="plan-card__currency">₹</span>
-                    <span className="plan-card__amount">{plan.price}</span>
+                    <RollingPrice value={formatRate(PRICE_PER_MINUTE)} />
                     <span className="plan-card__unit">/min</span>
                   </>
                 ) : (
                   <span className="plan-card__amount plan-card__amount--custom">Custom</span>
                 )}
               </div>
+
+              {plan.key === 'payg' && (
+                <div className="plan-card__band">
+                  <span className="plan-card__band-label">Monthly connected minutes</span>
+                  <RangeSelect value={rangeId} onChange={setRangeId} />
+                </div>
+              )}
 
               <ul className="plan-card__features">
                 {plan.features.map((feature) => (

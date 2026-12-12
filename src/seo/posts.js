@@ -67,7 +67,7 @@ export const POSTS = [
         "blocks": [
           {
             "kind": "p",
-            "text": "Can you hear real call recordings in the languages your patients speak? Does every outcome write back automatically? What happens the moment a patient reports a symptom? And what does a month of reminders cost? On Alterity: Rs 4 per connected minute plus GST, no setup fee, no monthly minimum."
+            "text": "Can you hear real call recordings in the languages your patients speak? Does every outcome write back automatically? What happens the moment a patient reports a symptom? And what does a month of reminders cost? On Alterity: Rs 5 per connected minute plus GST, no setup fee, no monthly minimum."
           }
         ]
       }
@@ -78,7 +78,7 @@ export const POSTS = [
     "related": [
       {
         "to": "/pricing",
-        "title": "Voice AI Pricing: Rs 4 per Connected Minute + GST"
+        "title": "Voice AI Pricing: Rs 5 per Connected Minute + GST"
       },
       {
         "to": "/buyers-guide",
@@ -111,7 +111,7 @@ export const POSTS = [
           },
           {
             "kind": "p",
-            "text": "The rate is Rs 4 per connected minute plus GST, and it bundles everything: the phone line, speech-to-text, the language model, the voice and the analytics dashboard. A month of 1,000 billable minutes costs Rs 4,000 plus GST. No contract, no minimum monthly commitment - a quiet month costs less, automatically."
+            "text": "The rate is Rs 5 per connected minute plus GST, and it bundles everything: the phone line, speech-to-text, the language model, the voice and the analytics dashboard. A month of 1,000 billable minutes costs Rs 5,000 plus GST. No contract, no minimum monthly commitment - a quiet month costs less, automatically."
           },
           {
             "kind": "callout",
@@ -159,7 +159,7 @@ export const POSTS = [
       }
     ],
     "title": "AI Voice Agent vs Telecaller in India: The Real Cost per Call (2026)",
-    "description": "What an AI voice agent costs per call in India versus a telecaller team: the ₹4 connected-minute rate, salary benchmarks and a worksheet.",
+    "description": "What an AI voice agent costs per call in India versus a telecaller team: the ₹5 connected-minute rate, salary benchmarks and a worksheet.",
     "datePublished": "2026-11-13",
     "byline": "Alterity team",
     "intro": [
@@ -172,7 +172,7 @@ export const POSTS = [
         "blocks": [
           {
             "kind": "p",
-            "text": "Alterity's pay-as-you-go rate is ₹4 per connected minute. That bundles speech-to-text, text-to-speech, the language model, telephony and analytics, so none of them arrives as a separate bill. Rates are in INR plus GST, there is no setup fee, and each call bills in steps: up to 30 seconds bills as 30 seconds, 31 to 60 seconds bills as a full minute, and beyond a minute you pay per second. At that rate, a month with 10,000 billable minutes - after the per-call rounding - costs ₹40,000 plus GST. Because calls round up, billable minutes run higher than connected minutes, so the same month of calling always costs at least the connected-minute figure, and more when calls are short."
+            "text": "Alterity's pay-as-you-go rate is ₹5 per connected minute. That bundles speech-to-text, text-to-speech, the language model, telephony and analytics, so none of them arrives as a separate bill. Rates are in INR plus GST, there is no setup fee, and each call bills in steps: up to 30 seconds bills as 30 seconds, 31 to 60 seconds bills as a full minute, and beyond a minute you pay per second. At that rate, a month with 10,000 billable minutes - after the per-call rounding - costs ₹50,000 plus GST. Because calls round up, billable minutes run higher than connected minutes, so the same month of calling always costs at least the connected-minute figure, and more when calls are short."
           },
           {
             "kind": "caption",
@@ -198,7 +198,7 @@ export const POSTS = [
           },
           {
             "kind": "p",
-            "text": "An example with made-up volumes: 10,000 billable minutes at ₹4 is ₹40,000, after the per-call rounding. If those calls confirm 2,000 appointments, the cost per confirmed appointment is ₹20. If they confirm 1,000, it is ₹40. The rate did not change; the outcome did. This is why pilot measurement matters more than rate shopping."
+            "text": "An example with made-up volumes: 10,000 billable minutes at ₹5 is ₹50,000, after the per-call rounding. If those calls confirm 2,000 appointments, the cost per confirmed appointment is ₹25. If they confirm 1,000, it is ₹50. The rate did not change; the outcome did. This is why pilot measurement matters more than rate shopping."
           }
         ]
       },
@@ -245,7 +245,7 @@ export const POSTS = [
         "blocks": [
           {
             "kind": "p",
-            "text": "What does an AI voice agent cost per hour of calls compared to a human agent? An hour of AI calling is 60 connected minutes: Rs 240 plus GST on Alterity's rate. A staffed telecaller hour costs more once salary, seat and telephony are included, and the AI hour comes with recordings and outcomes written back automatically."
+            "text": "What does an AI voice agent cost per hour of calls compared to a human agent? An hour of AI calling is 60 connected minutes: Rs 300 plus GST on Alterity's rate. A staffed telecaller hour costs more once salary, seat and telephony are included, and the AI hour comes with recordings and outcomes written back automatically."
           }
         ]
       }
@@ -361,7 +361,7 @@ export const POSTS = [
       }
     ],
     "title": "What a Connected Minute Means in Voice AI Billing",
-    "description": "What a connected minute is in voice AI billing, how per-call rounding works at the public ₹4 rate, and what to ask any vendor about billing.",
+    "description": "What a connected minute is in voice AI billing, how per-call rounding works at the public ₹5 rate, and what to ask any vendor about billing.",
     "datePublished": "2026-11-13",
     "byline": "Alterity team",
     "intro": [
@@ -382,11 +382,11 @@ export const POSTS = [
         "blocks": [
           {
             "kind": "p",
-            "text": "Alterity charges a flat ₹4 per connected minute plus GST, pay as you go, with no setup fee and no minimum monthly commitment. That one rate bundles speech-to-text, the language model, the voice, telephony and analytics, so none of them arrives as a separate bill. Committed monthly volumes move to a custom enterprise plan."
+            "text": "Alterity charges ₹5 per connected minute plus GST, pay as you go, with no setup fee and no minimum monthly commitment. That one rate bundles speech-to-text, the language model, the voice, telephony and analytics, so none of them arrives as a separate bill. Committed monthly volumes move to a custom enterprise plan."
           },
           {
             "kind": "p",
-            "text": "Each call bills in steps: up to 30 seconds bills as 30 seconds, 31 to 60 seconds bills as a full minute, and beyond a minute you pay per second. So a 20-second call bills 30 seconds (₹2), a 45-second call bills one minute (₹4), and a 90-second call bills 90 seconds (₹6) - all plus GST."
+            "text": "Each call bills in steps: up to 30 seconds bills as 30 seconds, 31 to 60 seconds bills as a full minute, and beyond a minute you pay per second. So a 20-second call bills 30 seconds (₹2.50), a 45-second call bills one minute (₹5.00), and a 90-second call bills 90 seconds (₹7.50) - all plus GST."
           },
           {
             "kind": "caption",
@@ -405,7 +405,7 @@ export const POSTS = [
         "blocks": [
           {
             "kind": "p",
-            "text": "Because each call rounds up, billable minutes run higher than connected minutes. The effect is largest on short calls: a campaign of 20-second answer-and-confirm calls bills one and a half times its connected time. A month with 10,000 billable minutes - after the per-call rounding - costs ₹40,000 plus GST, and the same month of calling always costs at least the connected-minute figure. When you model costs, estimate average call duration first, apply the rounding steps, then multiply."
+            "text": "Because each call rounds up, billable minutes run higher than connected minutes. The effect is largest on short calls: a campaign of 20-second answer-and-confirm calls bills one and a half times its connected time. A month with 10,000 billable minutes - after the per-call rounding - costs ₹50,000 plus GST, and the same month of calling always costs at least the connected-minute figure. When you model costs, estimate average call duration first, apply the rounding steps, then multiply."
           }
         ]
       },
@@ -441,12 +441,12 @@ export const POSTS = [
       }
     ],
     "title": "What an AI Voice Agent Costs per Month in India",
-    "description": "Worked monthly costs for an AI voice agent in India at the public ₹4 rate: 1,000, 10,000 and 50,000 billable minutes, and what drives the total.",
+    "description": "Worked monthly costs for an AI voice agent in India at the public ₹5 rate: 1,000, 10,000 and 50,000 billable minutes, and what drives the total.",
     "datePublished": "2026-11-13",
     "byline": "Alterity team",
     "intro": [
-      "Voice AI pricing in India comes in two shapes: per connected minute or per-seat subscription. At Alterity's public rate of ₹4 per connected minute plus GST - speech-to-text, the language model, the voice, telephony and analytics included - a 10,000-minute month costs ₹40,000 plus GST, with no setup fee and no minimum monthly commitment. The worked numbers follow.",
-      "Monthly cost questions deserve monthly arithmetic. At Alterity's public pay-as-you-go rate of ₹4 per connected minute plus GST, the monthly bill is a straight multiplication - once you account for how each call is rounded."
+      "Voice AI pricing in India comes in two shapes: per connected minute or per-seat subscription. At Alterity's public rate of ₹5 per connected minute plus GST - speech-to-text, the language model, the voice, telephony and analytics included - a 10,000-minute month costs ₹50,000 plus GST, with no setup fee and no minimum monthly commitment. The worked numbers follow.",
+      "Monthly cost questions deserve monthly arithmetic. At Alterity's public pay-as-you-go rate of ₹5 per connected minute plus GST, the monthly bill is a straight multiplication - once you account for how each call is rounded."
     ],
     "sections": [
       {
@@ -474,9 +474,9 @@ export const POSTS = [
           {
             "kind": "bullets",
             "items": [
-              "1,000 billable minutes in a month: ₹4,000 plus GST. Roughly a small pilot - a few hundred short confirmation calls.",
-              "10,000 billable minutes: ₹40,000 plus GST. For example, about 5,000 answered calls averaging two billable minutes each.",
-              "50,000 billable minutes: ₹2,00,000 plus GST. Steady outbound volume across several campaigns."
+              "1,000 billable minutes in a month: ₹5,000 plus GST. Roughly a small pilot - a few hundred short confirmation calls.",
+              "10,000 billable minutes: ₹50,000 plus GST. For example, about 5,000 answered calls averaging two billable minutes each.",
+              "50,000 billable minutes: ₹2,50,000 plus GST. Steady outbound volume across several campaigns."
             ]
           },
           {
@@ -499,7 +499,7 @@ export const POSTS = [
         "blocks": [
           {
             "kind": "p",
-            "text": "A monthly bill buys minutes, not outcomes. Whether ₹40,000 is expensive depends on what the calls complete - payments promised, orders confirmed, appointments kept. The telecaller comparison article works through cost per completed task; it is the number worth comparing, not the rate."
+            "text": "A monthly bill buys minutes, not outcomes. Whether ₹50,000 is expensive depends on what the calls complete - payments promised, orders confirmed, appointments kept. The telecaller comparison article works through cost per completed task; it is the number worth comparing, not the rate."
           }
         ]
       }
@@ -518,11 +518,11 @@ export const POSTS = [
       }
     ],
     "title": "How to Compare AI Voice Calling Prices in India",
-    "description": "Per minute, per call, per seat or platform fee: put two AI voice calling quotes on the same footing, with Alterity's flat ₹4 rate as the worked example.",
+    "description": "Per minute, per call, per seat or platform fee: put two AI voice calling quotes on the same footing, with Alterity's ₹5 rate as the worked example.",
     "datePublished": "2026-11-13",
     "byline": "Alterity team",
     "intro": [
-      "Vendors price AI voice calling in several ways - per minute, per call, per seat, or bundled into a platform fee - and the models do not compare line to line. Two quotes for the same calling workload can produce very different bills. This guide shows how to put any quote on the same footing, using Alterity's own rate - a flat ₹4 per connected minute plus GST, with speech-to-text, the language model, the voice, telephony and analytics bundled in - as the worked example."
+      "Vendors price AI voice calling in several ways - per minute, per call, per seat, or bundled into a platform fee - and the models do not compare line to line. Two quotes for the same calling workload can produce very different bills. This guide shows how to put any quote on the same footing, using Alterity's own rate - ₹5 per connected minute plus GST, with speech-to-text, the language model, the voice, telephony and analytics bundled in - as the worked example."
     ],
     "sections": [
       {
@@ -539,7 +539,7 @@ export const POSTS = [
         "blocks": [
           {
             "kind": "p",
-            "text": "Per-call rounding changes what a per-minute rate means. Alterity's steps: up to 30 seconds bills as 30 seconds, 31 to 60 seconds bills as a full minute, and beyond a minute you pay per second. Worked examples at the ₹4 rate: a 20-second call costs ₹2, a 45-second call costs ₹4, a 90-second call costs ₹6. Short calls feel rounding most - apply each vendor's rounding to your own expected call durations, not to an average."
+            "text": "Per-call rounding changes what a per-minute rate means. Alterity's steps: up to 30 seconds bills as 30 seconds, 31 to 60 seconds bills as a full minute, and beyond a minute you pay per second. Worked examples at the ₹5 rate: a 20-second call costs ₹2.50, a 45-second call costs ₹5.00, a 90-second call costs ₹7.50. Short calls feel rounding most - apply each vendor's rounding to your own expected call durations, not to an average."
           }
         ]
       },
@@ -557,7 +557,7 @@ export const POSTS = [
         "blocks": [
           {
             "kind": "p",
-            "text": "At ₹4 per connected minute plus GST - no setup fee, no minimum monthly commitment - a month of 10,000 billable minutes costs ₹40,000 plus GST. The only rate comparison that matters is the one run on your own call volumes and durations."
+            "text": "At ₹5 per connected minute plus GST - no setup fee, no minimum monthly commitment - a month of 10,000 billable minutes costs ₹50,000 plus GST. The only rate comparison that matters is the one run on your own call volumes and durations."
           },
           {
             "kind": "caption",
@@ -764,7 +764,7 @@ export const POSTS = [
         "blocks": [
           {
             "kind": "p",
-            "text": "Alterity charges a flat ₹4 per connected minute plus GST, pay as you go, with no setup fee and no minimum monthly commitment. Reminder calls are short, and each call bills in steps: up to 30 seconds bills as 30 seconds, 31 to 60 seconds bills as a full minute, and beyond a minute you pay per second. Run your appointment volume through the steps for your own figure."
+            "text": "Alterity charges ₹5 per connected minute plus GST, pay as you go, with no setup fee and no minimum monthly commitment. Reminder calls are short, and each call bills in steps: up to 30 seconds bills as 30 seconds, 31 to 60 seconds bills as a full minute, and beyond a minute you pay per second. Run your appointment volume through the steps for your own figure."
           },
           {
             "kind": "caption",
@@ -787,7 +787,7 @@ export const POSTS = [
       }
     ],
     "title": "Fee Reminder and Admissions Calling for Education Providers",
-    "description": "How education providers use AI calling for fee reminders, admissions follow-ups and parent communication - in the family's language, at ₹4 per connected minute.",
+    "description": "How education providers use AI calling for fee reminders, admissions follow-ups and parent communication - in the family's language, at ₹5 per connected minute.",
     "datePublished": "2026-11-13",
     "byline": "Alterity team",
     "intro": [
@@ -826,7 +826,7 @@ export const POSTS = [
         "blocks": [
           {
             "kind": "p",
-            "text": "Alterity charges a flat ₹4 per connected minute plus GST, pay as you go, with no setup fee and no minimum monthly commitment. Each call bills in steps: up to 30 seconds bills as 30 seconds, 31 to 60 seconds bills as a full minute, and beyond a minute you pay per second - so a month of short reminder calls stays proportionately inexpensive. Run your own call volumes through the steps for a figure."
+            "text": "Alterity charges ₹5 per connected minute plus GST, pay as you go, with no setup fee and no minimum monthly commitment. Each call bills in steps: up to 30 seconds bills as 30 seconds, 31 to 60 seconds bills as a full minute, and beyond a minute you pay per second - so a month of short reminder calls stays proportionately inexpensive. Run your own call volumes through the steps for a figure."
           },
           {
             "kind": "caption",

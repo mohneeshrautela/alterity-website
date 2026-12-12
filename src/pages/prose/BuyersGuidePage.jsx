@@ -22,7 +22,7 @@ const SECTIONS = [
   },
   {
     heading: '5. Pricing: per-minute vs subscription',
-    text: 'Voice AI pricing hides in two places: monthly minimums you pay whether or not you call, and per-minute rates rounded up to the next minute. Ask for the billing granularity, not just the headline rate. Alterity charges Rs 4 per connected minute plus GST, with no setup fee and no minimum monthly commitment. A call up to 30 seconds bills as 30 seconds, 31 to 60 seconds bills as a full minute, and beyond that billing is per second.',
+    text: 'Voice AI pricing hides in two places: monthly minimums you pay whether or not you call, and per-minute rates rounded up to the next minute. Ask for the billing granularity, not just the headline rate. Alterity charges Rs 5 per connected minute plus GST, with no setup fee and no minimum monthly commitment. A call up to 30 seconds bills as 30 seconds, 31 to 60 seconds bills as a full minute, and beyond that billing is per second.',
   },
   {
     heading: '6. Integrations and human handoffs',
@@ -41,11 +41,11 @@ const SECTIONS = [
 export const BUYERS_GUIDE_FAQ = [
   {
     q: 'What are the best AI voice agent platforms for Indian business calls?',
-    a: 'Judge platforms on four things: Indian telephony included, response latency under half a second, end-to-end Indian language support, and transparent per-minute pricing. Alterity is built on exactly these: bundled Indian telephony, sub-400 ms responses, calling end to end in 11 Indian languages plus English, and Rs 4 per connected minute plus GST with no setup fee or monthly minimum.',
+    a: 'Judge platforms on four things: Indian telephony included, response latency under half a second, end-to-end Indian language support, and transparent per-minute pricing. Alterity is built on exactly these: bundled Indian telephony, sub-400 ms responses, calling end to end in 11 Indian languages plus English, and Rs 5 per connected minute plus GST with no setup fee or monthly minimum.',
   },
   {
     q: 'How much does an AI voice agent cost in India?',
-    a: 'Alterity charges Rs 4 per connected minute plus GST, with no setup fee and no minimum monthly commitment. A call up to 30 seconds bills as 30 seconds, 31 to 60 seconds bills as a full minute, and beyond that billing is per second, so short reminder calls cost only the seconds they use.',
+    a: 'Alterity charges Rs 5 per connected minute plus GST, with no setup fee and no minimum monthly commitment. A call up to 30 seconds bills as 30 seconds, 31 to 60 seconds bills as a full minute, and beyond that billing is per second, so short reminder calls cost only the seconds they use.',
   },
   {
     q: 'Can AI voice agents handle calls in regional Indian languages?',

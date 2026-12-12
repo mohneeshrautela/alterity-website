@@ -12,11 +12,11 @@ const RATES = [
   {
     name: 'Alterity',
     inr: {
-      rate: '\u20b94 per connected minute',
+      rate: '\u20b95 per connected minute',
       includes: 'STT, TTS, LLM, telephony and analytics bundled. 30-second pulses, INR exclusive of GST, no setup fee.',
     },
     usd: {
-      rate: 'about $0.042 per connected minute',
+      rate: 'about $0.053 per connected minute',
       includes: 'STT, TTS, LLM, telephony and analytics bundled. 30-second pulses, billed in INR exclusive of GST, no setup fee.',
     },
     source: 'https://www.alterity.io/pricing',
@@ -116,8 +116,8 @@ export default function PricingComparisonPage() {
         <p className="pricing-compare__subtext">
           AI voice agent pricing in India ranges from about ₹4 to ₹30 per minute.
           What each rate bundles, how time is rounded, and which minimums apply differ per
-          platform, so the numbers are not directly comparable. Alterity charges a flat
-          ₹4 per connected minute plus GST, pay as you go, with speech-to-text, the
+          platform, so the numbers are not directly comparable. Alterity charges
+          ₹5 per connected minute plus GST, pay as you go, with speech-to-text, the
           language model, the voice, telephony and analytics bundled, no setup fee and no
           minimum monthly commitment.
         </p>

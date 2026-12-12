@@ -55,7 +55,7 @@ export const USECASE_PROSE = {
         "blocks": [
           {
             "kind": "p",
-            "text": "Alterity charges a flat ₹4 per connected minute plus GST, pay as you go, with no setup fee and no minimum monthly commitment. The rate bundles speech-to-text, the language model, the voice, telephony and analytics. Each call bills in steps: up to 30 seconds bills as 30 seconds, 31 to 60 seconds bills as a full minute, beyond that per second. A hypothetical example: a month with 10,000 billable minutes across pre-due, follow-up and promise-to-pay calls costs ₹40,000 plus GST. The pricing page works through more volumes."
+            "text": "Alterity charges ₹5 per connected minute plus GST, pay as you go, with no setup fee and no minimum monthly commitment. The rate bundles speech-to-text, the language model, the voice, telephony and analytics. Each call bills in steps: up to 30 seconds bills as 30 seconds, 31 to 60 seconds bills as a full minute, beyond that per second. A hypothetical example: a month with 10,000 billable minutes across pre-due, follow-up and promise-to-pay calls costs ₹50,000 plus GST. The pricing page works through more volumes."
           },
           {
             "kind": "caption",
@@ -153,7 +153,7 @@ export const USECASE_PROSE = {
         "blocks": [
           {
             "kind": "p",
-            "text": "Alterity charges a flat ₹4 per connected minute plus GST, pay as you go, with no setup fee and no minimum monthly commitment - the rate bundles speech-to-text, the language model, the voice, telephony and analytics. Each call bills in steps: up to 30 seconds bills as 30 seconds, 31 to 60 seconds bills as a full minute, and beyond a minute you pay per second. Confirmation calls are short, so the rounding step matters. A hypothetical example: if each of 5,000 answered calls lasts 40 seconds, every call rounds up to one minute - 5,000 billable minutes, ₹20,000 plus GST - and every avoided return comes out of that number. The actual cost depends on each answered call's duration and the rounding steps."
+            "text": "Alterity charges ₹5 per connected minute plus GST, pay as you go, with no setup fee and no minimum monthly commitment - the rate bundles speech-to-text, the language model, the voice, telephony and analytics. Each call bills in steps: up to 30 seconds bills as 30 seconds, 31 to 60 seconds bills as a full minute, and beyond a minute you pay per second. Confirmation calls are short, so the rounding step matters. A hypothetical example: if each of 5,000 answered calls lasts 40 seconds, every call rounds up to one minute - 5,000 billable minutes, ₹25,000 plus GST - and every avoided return comes out of that number. The actual cost depends on each answered call's duration and the rounding steps."
           },
           {
             "kind": "caption",
@@ -229,7 +229,7 @@ export const USECASE_PROSE = {
         "blocks": [
           {
             "kind": "p",
-            "text": "Alterity charges a flat ₹4 per connected minute plus GST, pay as you go, with no setup fee and no minimum monthly commitment - the rate bundles speech-to-text, the language model, the voice, telephony and analytics. Each call bills in steps: up to 30 seconds bills as 30 seconds, 31 to 60 seconds bills as a full minute, beyond that per second. Language does not change the rate: a call in Tamil bills the same as a call in English. A hypothetical example: if each of 2,000 answered calls lasts 50 seconds, every call rounds up to one minute - 2,000 billable minutes, ₹8,000 plus GST. The actual cost depends on each answered call's duration and the rounding steps."
+            "text": "Alterity charges ₹5 per connected minute plus GST, pay as you go, with no setup fee and no minimum monthly commitment - the rate bundles speech-to-text, the language model, the voice, telephony and analytics. Each call bills in steps: up to 30 seconds bills as 30 seconds, 31 to 60 seconds bills as a full minute, beyond that per second. Language does not change the rate: a call in Tamil bills the same as a call in English. A hypothetical example: if each of 2,000 answered calls lasts 50 seconds, every call rounds up to one minute - 2,000 billable minutes, ₹10,000 plus GST. The actual cost depends on each answered call's duration and the rounding steps."
           },
           {
             "kind": "caption",
@@ -294,7 +294,7 @@ export const USECASE_PROSE = {
         "blocks": [
           {
             "kind": "p",
-            "text": "Alterity charges a flat ₹4 per connected minute plus GST, pay as you go, with no setup fee and no minimum monthly commitment - the rate bundles speech-to-text, the language model, the voice, telephony and analytics. Each call bills in steps: up to 30 seconds bills as 30 seconds, 31 to 60 seconds bills as a full minute, and beyond a minute you pay per second. A hypothetical example: if each of 3,000 answered calls lasts 45 seconds, every call rounds up to one minute - 3,000 billable minutes, ₹12,000 plus GST. The actual cost depends on each answered call's duration and the rounding steps."
+            "text": "Alterity charges ₹5 per connected minute plus GST, pay as you go, with no setup fee and no minimum monthly commitment - the rate bundles speech-to-text, the language model, the voice, telephony and analytics. Each call bills in steps: up to 30 seconds bills as 30 seconds, 31 to 60 seconds bills as a full minute, and beyond a minute you pay per second. A hypothetical example: if each of 3,000 answered calls lasts 45 seconds, every call rounds up to one minute - 3,000 billable minutes, ₹15,000 plus GST. The actual cost depends on each answered call's duration and the rounding steps."
           },
           {
             "kind": "caption",
@@ -378,7 +378,7 @@ export const USECASE_PROSE = {
         "blocks": [
           {
             "kind": "p",
-            "text": "Alterity charges a flat ₹4 per connected minute plus GST, pay as you go, with no setup fee and no minimum monthly commitment. The rate bundles speech-to-text, the language model, the voice, telephony and analytics. Each call bills in steps: up to 30 seconds bills as 30 seconds, 31 to 60 seconds bills as a full minute, beyond that per second. A hypothetical example: if each of 5,000 reminder calls in a month lasts 45 seconds, every call rounds up to one minute - 5,000 billable minutes, ₹20,000 plus GST. The pricing page works through more volumes."
+            "text": "Alterity charges ₹5 per connected minute plus GST, pay as you go, with no setup fee and no minimum monthly commitment. The rate bundles speech-to-text, the language model, the voice, telephony and analytics. Each call bills in steps: up to 30 seconds bills as 30 seconds, 31 to 60 seconds bills as a full minute, beyond that per second. A hypothetical example: if each of 5,000 reminder calls in a month lasts 45 seconds, every call rounds up to one minute - 5,000 billable minutes, ₹25,000 plus GST. The pricing page works through more volumes."
           },
           {
             "kind": "caption",
@@ -415,7 +415,7 @@ export const USECASE_PROSE = {
       }
     ],
     "title": "AI voice agents for insurance premium renewal reminders",
-    "description": "Alterity's AI voice agents run insurance premium renewal reminder calls in 11 Indian languages - before the due date, during the grace period and after lapse - with insurer-approved scripts, payment-link follow-up and every call on record. Flat Rs 4 per connected minute plus GST.",
+    "description": "Alterity's AI voice agents run insurance premium renewal reminder calls in 11 Indian languages - before the due date, during the grace period and after lapse - with insurer-approved scripts, payment-link follow-up and every call on record. Rs 5 per connected minute plus GST.",
     "intro": [
       "An AI voice agent for insurance premium renewals calls every policyholder on your list before the due date, on the due date, and through the grace period, in the policyholder's language. It follows your approved script and disclosures, takes payment intent on the call, captures the outcome as structured fields, and hands the call to your team when a person is needed.",
       "Premiums lapse when reminders arrive late, in the wrong language, or without a way to pay on the call. An AI voice agent runs the renewal cadence for every policy on the list - before the due date, on it, through the grace period, and after lapse - in the policyholder's language, and hands the call to a person when the conversation needs one."
@@ -468,7 +468,7 @@ export const USECASE_PROSE = {
         "blocks": [
           {
             "kind": "p",
-            "text": "Alterity charges a flat Rs 4 per connected minute plus GST, pay as you go, with no setup fee and no minimum monthly commitment. The rate bundles speech-to-text, the language model, the voice, telephony and analytics. Each call bills in steps: up to 30 seconds bills as 30 seconds, 31 to 60 seconds bills as a full minute, beyond that per second. A hypothetical example: a month with 10,000 billable minutes - after the per-call rounding - costs Rs 40,000 plus GST. The pricing page works through more volumes."
+            "text": "Alterity charges Rs 5 per connected minute plus GST, pay as you go, with no setup fee and no minimum monthly commitment. The rate bundles speech-to-text, the language model, the voice, telephony and analytics. Each call bills in steps: up to 30 seconds bills as 30 seconds, 31 to 60 seconds bills as a full minute, beyond that per second. A hypothetical example: a month with 10,000 billable minutes - after the per-call rounding - costs Rs 50,000 plus GST. The pricing page works through more volumes."
           },
           {
             "kind": "caption",
@@ -531,7 +531,7 @@ export const USECASE_PROSE = {
       }
     ],
     "title": "Replace your IVR with an AI-powered one",
-    "description": "Replace your IVR with an AI-powered one: menus where they work, AI voice agents in 11 Indian languages when calls need it. Rs 4 per connected minute plus GST.",
+    "description": "Replace your IVR with an AI-powered one: menus where they work, AI voice agents in 11 Indian languages when calls need it. Rs 5 per connected minute plus GST.",
     "intro": [
       "Replacing your IVR does not mean ripping out the menu your callers know. An Alterity IVR is a flow: keypad menus, information playback and digit capture where they work, an AI voice agent at the steps where a caller's need goes beyond a menu, and your team when a person should take over. Your published numbers stay the same, and call types move to the new flow one at a time."
     ],
@@ -593,7 +593,7 @@ export const USECASE_PROSE = {
         "blocks": [
           {
             "kind": "p",
-            "text": "Alterity charges a flat \u20B94 per connected minute plus GST, pay as you go, with no setup fee and no minimum monthly commitment. The rate bundles speech-to-text, the language model, the voice, telephony and analytics. Each call bills in steps: up to 30 seconds bills as 30 seconds, 31 to 60 seconds bills as a full minute, beyond that per second. A hypothetical example: a month with 10,000 billable minutes - after the per-call rounding - costs \u20B940,000 plus GST. The pricing page works through more volumes."
+            "text": "Alterity charges \u20B95 per connected minute plus GST, pay as you go, with no setup fee and no minimum monthly commitment. The rate bundles speech-to-text, the language model, the voice, telephony and analytics. Each call bills in steps: up to 30 seconds bills as 30 seconds, 31 to 60 seconds bills as a full minute, beyond that per second. A hypothetical example: a month with 10,000 billable minutes - after the per-call rounding - costs \u20B950,000 plus GST. The pricing page works through more volumes."
           },
           {
             "kind": "caption",
@@ -668,7 +668,7 @@ export const COMPARE_PAGES = {
             "rows": [
               ["Caller experience", "Fixed menus and keypad input; the caller follows the paths offered", "Open conversation; the caller says what they need in their own words"],
               ["Languages", "One recorded prompt set per language; each new language means new recordings to maintain", "11 Indian languages plus English, set per campaign, with Hindi-English switching within a call"],
-              ["Cost model", "Per-line licensing, telephony and speech add-ons billed separately", "₹4 per connected minute plus GST, all-inclusive, no setup fee and no minimum monthly commitment"],
+              ["Cost model", "Per-line licensing, telephony and speech add-ons billed separately", "₹5 per connected minute plus GST, all-inclusive, no setup fee and no minimum monthly commitment"],
               ["Best use", "High-volume lines with a few known requests and fixed routing", "Varied requests, outbound reminder and renewal calls, tasks that need a conversation"]
             ]
           }
@@ -712,7 +712,7 @@ export const COMPARE_PAGES = {
         "blocks": [
           {
             "kind": "p",
-            "text": "Compare cost per completed task rather than cost per minute: what each setup costs you for a call that actually achieved something - a confirmation recorded, an appointment rescheduled. Run your own call volumes on both sides of the comparison. On the Alterity side the arithmetic is simple: a flat ₹4 per connected minute plus GST, all-inclusive, with no setup fee and no minimum monthly commitment."
+            "text": "Compare cost per completed task rather than cost per minute: what each setup costs you for a call that actually achieved something - a confirmation recorded, an appointment rescheduled. Run your own call volumes on both sides of the comparison. On the Alterity side the arithmetic is simple: ₹5 per connected minute plus GST, all-inclusive, with no setup fee and no minimum monthly commitment."
           },
           {
             "kind": "caption",
@@ -745,7 +745,7 @@ export const COMPARE_PAGES = {
           },
           {
             "kind": "p",
-            "text": "Compare cost per completed task, not cost per minute: what each setup costs for a call that actually achieved something. On Alterity the agent costs a flat ₹4 per connected minute plus GST, all-inclusive, with no setup fee and no minimum monthly commitment."
+            "text": "Compare cost per completed task, not cost per minute: what each setup costs for a call that actually achieved something. On Alterity the agent costs ₹5 per connected minute plus GST, all-inclusive, with no setup fee and no minimum monthly commitment."
           }
         ]
       }
@@ -802,7 +802,7 @@ export const COMPARE_PAGES = {
         "blocks": [
           {
             "kind": "p",
-            "text": "Alterity charges a flat ₹4 per connected minute plus GST, pay as you go, with no setup fee and no minimum monthly commitment. Each call bills in steps: up to 30 seconds bills as 30 seconds, 31 to 60 seconds bills as a full minute, and beyond a minute you pay per second. A hypothetical example: if each of 1,000 answered calls lasts 35 seconds, every call rounds up to one minute - 1,000 billable minutes, ₹4,000 plus GST. The actual cost depends on each answered call's duration and the rounding steps."
+            "text": "Alterity charges ₹5 per connected minute plus GST, pay as you go, with no setup fee and no minimum monthly commitment. Each call bills in steps: up to 30 seconds bills as 30 seconds, 31 to 60 seconds bills as a full minute, and beyond a minute you pay per second. A hypothetical example: if each of 1,000 answered calls lasts 35 seconds, every call rounds up to one minute - 1,000 billable minutes, ₹5,000 plus GST. The actual cost depends on each answered call's duration and the rounding steps."
           },
           {
             "kind": "caption",

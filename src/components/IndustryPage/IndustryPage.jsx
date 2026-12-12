@@ -181,7 +181,7 @@ export default function IndustryPage() {
         <div className="ind-band">
           <h3>See it on your own call list.</h3>
           <FlowButton text="Start a Pilot" variant="black" />
-          <p className="ind-band-sub">Pricing is &#8377;4 per connected minute, exclusive of GST - up to 30 seconds bills as 30 seconds, 31 to 60 seconds bills as a full minute, beyond that per second - <Link to="/pricing">See Alterity voice AI pricing</Link></p>
+          <p className="ind-band-sub">Pricing is &#8377;5 per connected minute, exclusive of GST - up to 30 seconds bills as 30 seconds, 31 to 60 seconds bills as a full minute, beyond that per second - <Link to="/pricing">See Alterity voice AI pricing</Link></p>
         </div>
       </section>
     </div>

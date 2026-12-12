@@ -2,6 +2,7 @@ import { useState, useRef, useEffect } from 'react'
 import './CalculatorPage.css'
 import { Link } from 'react-router-dom'
 import FlowButton from '../FlowButton/FlowButton'
+import { PRICE_PER_MINUTE, formatRate } from '../../lib/pricing'
 
 /* ── Helpers ─────────────────────────────────────────── */
 const fmt  = (n) => Math.round(n).toLocaleString('en-IN')
@@ -50,7 +51,7 @@ function Callout({ label, value, variant }) {
 const STEPS = [
   { title: 'Call Volume',           subtitle: 'How many accounts are you working each month?',               badge: null },
   { title: 'Human Telecaller Cost', subtitle: 'What does your current team actually cost?',                   badge: 'human' },
-  { title: 'AI Pay per Minute',     subtitle: 'Configure the Alterity AI pricing — pay only for talk time.',  badge: 'ai' },
+  { title: 'AI Pay per Minute',     subtitle: 'Alterity bills ₹5 per connected minute — pay only for talk time.',  badge: 'ai' },
   { title: 'Recovery Impact',       subtitle: 'Estimate the financial uplift from higher recovery rates.',    badge: 'recovery' },
 ]
 
@@ -95,7 +96,6 @@ export default function CalculatorPage() {
   const [connectedCallsPerDay, setConnectedCallsPerDay] = useState(45)
 
   /* AI */
-  const [aiRatePerMinute,   setAiRatePerMinute]   = useState(4)
   const [aiCallDurationSec, setAiCallDurationSec] = useState(75)
 
   /* RECOVERY */
@@ -115,7 +115,7 @@ export default function CalculatorPage() {
 
   const aiCallDurationMin = aiCallDurationSec / 60
   const totalAiMinutes    = Math.round(totalConnectedCalls * aiCallDurationMin)
-  const aiMonthlyCost     = totalAiMinutes * aiRatePerMinute
+  const aiMonthlyCost     = totalAiMinutes * PRICE_PER_MINUTE
   const aiCostPerCall     = aiMonthlyCost / totalConnectedCalls
 
   const monthlySavings  = Math.max(0, humanMonthlyCost - aiMonthlyCost)
@@ -148,7 +148,7 @@ export default function CalculatorPage() {
   const stepSummaries = [
     `${fmt(accountsPerMonth)} accounts · ${attemptsPerAccount} attempts · ${workingDays} days`,
     `${agentsRequired} agents · ${inr(fullyLoadedPerAgent)}/agent · Total ${inr(humanMonthlyCost)}/mo`,
-    `₹${aiRatePerMinute.toFixed(1)}/min · ${aiCallDurationSec}s · Total ${inr(aiMonthlyCost)}/mo`,
+    `₹${formatRate(PRICE_PER_MINUTE)}/min · ${aiCallDurationSec}s · Total ${inr(aiMonthlyCost)}/mo`,
     `${currentRecoveryRate}% → ${pct(newRecoveryRate * 100)} · +${inr(additionalRecovery)}/mo`,
   ]
 
@@ -234,12 +234,12 @@ export default function CalculatorPage() {
             </>}
 
             {step === 2 && <>
-              <SliderField label="Rate per Minute (₹)" value={aiRatePerMinute}   min={1}  max={20}  step={0.5} onChange={setAiRatePerMinute}   display={v => '₹' + v.toFixed(1) + '/min'} hint="no SaaS fee, no per-call fee" />
               <SliderField label="Avg Call Duration"   value={aiCallDurationSec} min={30} max={300} step={5}   onChange={setAiCallDurationSec} display={v => `${v}s (${(v/60).toFixed(2)} min)`} hint="60–90s typical for recovery" />
               <div className="wiz-callout-row">
                 <Callout label="Total Calls"          value={totalConnectedCalls.toLocaleString('en-IN')} />
                 <Callout label="Total Minutes Billed" value={totalAiMinutes.toLocaleString('en-IN') + ' min'} />
               </div>
+              <Callout label="Rate per Minute" value={'₹' + formatRate(PRICE_PER_MINUTE) + '/min'} />
               <Callout label="AI Monthly Cost" value={inr(aiMonthlyCost)} variant="total" />
               {aiMoreExpensive && (
                 <div className="wiz-warning">
@@ -407,7 +407,7 @@ export default function CalculatorPage() {
                   <BRow label="Total Connected Calls"  val={totalConnectedCalls.toLocaleString('en-IN')} />
                   <BRow label="Avg Call Duration"      val={`${aiCallDurationSec}s (${aiCallDurationMin.toFixed(2)} min)`} />
                   <BRow label="Total Minutes Billed"   val={totalAiMinutes.toLocaleString('en-IN') + ' min'} />
-                  <BRow label="Rate per Minute"        val={'₹' + aiRatePerMinute.toFixed(1) + '/min'} />
+                  <BRow label="Rate per Minute"        val={'₹' + formatRate(PRICE_PER_MINUTE) + '/min'} />
                   <BRow label="SaaS / Platform Fee"    val="₹0" />
                   <BRow label="Per-Call Fee"           val="₹0" />
                   <BRow label="Total Monthly"          val={inr(aiMonthlyCost)}  bold />
@@ -497,7 +497,7 @@ export default function CalculatorPage() {
           <ul>
             <li>Call volume: delinquent accounts per month, call attempts per account, and working days per month.</li>
             <li>Human telecaller cost: salary, PF and ESI, incentives, telephony, seat and office cost, supervisor allocation, amortised training and attrition, and connected calls per agent per day.</li>
-            <li>AI pay per minute: rate per minute and average call duration in seconds.</li>
+            <li>AI pay per minute: the rate is ₹5 per connected minute, plus the average call duration in seconds.</li>
             <li>Recovery impact: average loan amount, current recovery rate, and the AI recovery uplift.</li>
           </ul>
 
@@ -506,7 +506,7 @@ export default function CalculatorPage() {
             <li>Total connected calls = accounts per month × attempts per account.</li>
             <li>Agents required = total connected calls ÷ (connected calls per agent per day × working days), rounded up, with a minimum of 1.</li>
             <li>Human monthly cost = agents required × fully loaded cost per agent. Cost per call = monthly cost ÷ total connected calls.</li>
-            <li>AI minutes = total connected calls × call duration in minutes, rounded to a whole number. AI monthly cost = AI minutes × rate per minute, with no platform or per-call fee added.</li>
+            <li>AI minutes = total connected calls × call duration in minutes, rounded to a whole number. AI monthly cost = AI minutes × ₹5, with no platform or per-call fee added.</li>
             <li>Monthly savings = human monthly cost minus AI monthly cost, never below zero. Annual savings = monthly savings × 12.</li>
             <li>New recovery rate = current rate + uplift, capped at 85%. Additional recovery = accounts × (new rate − current rate) × average loan.</li>
             <li>ROI multiplier = (monthly savings + additional recovery) ÷ AI monthly cost.</li>

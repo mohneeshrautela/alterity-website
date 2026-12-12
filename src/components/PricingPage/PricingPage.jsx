@@ -16,19 +16,19 @@ const PRICING_FAQ_ITEMS = [
     id: 'pricing-faq-2',
     question: "What's the difference between Pay as you go and Enterprise?",
     answer:
-      "Pay as you go gives you the full stack — STT, TTS, LLM reasoning, telephony, and analytics — at a flat ₹4/connected minute with no minimum. Enterprise adds advanced platform controls, analytics, integrations, private deployment options, priority support, and pricing based on your volume.",
+      "Pay as you go gives you the full stack — STT, TTS, LLM reasoning, telephony, and analytics — at ₹5 per connected minute, with no minimum. Enterprise adds advanced platform controls, analytics, integrations, private deployment options, priority support, and pricing based on your volume.",
   },
   {
     id: 'pricing-faq-3',
     question: 'Is there a setup fee?',
     answer:
-      "No. Pay as you go is a flat per-minute rate with no setup fee — STT, TTS, LLM, telephony, and analytics are all bundled in. Enterprise onboarding and deployment options are scoped during the volume review.",
+      "No. Pay as you go is a per-minute rate with no setup fee — STT, TTS, LLM, telephony, and analytics are all bundled in. Enterprise onboarding and deployment options are scoped during the volume review.",
   },
   {
     id: 'pricing-faq-4',
     question: 'Do rates come down at higher volume?',
     answer:
-      "Yes. Once your monthly call volume justifies it, Enterprise unlocks a custom rate below the standard per-minute price, along with private deployment and compliance features Pay as you go doesn't include.",
+      "The rate is the same at every volume: ₹5 per connected minute plus GST. Enterprise adds custom terms, private deployment and compliance features Pay as you go doesn't include.",
   },
   {
     id: 'pricing-faq-5',
@@ -46,14 +46,14 @@ const PRICING_FAQ_ITEMS = [
     id: 'pricing-faq-7',
     question: 'What does a month of AI calling cost?',
     answer:
-      "Alterity charges a flat ₹4 per connected minute plus GST, with no setup fee and no minimum - speech-to-text, the language model, the voice, telephony and analytics are bundled. Billing works in steps: a call of up to 30 seconds is billed as 30 seconds, a call longer than 30 seconds and up to 60 seconds is billed as one minute, and beyond one minute you pay per second. Any answered call counts as connected, including short pickups and answering machines. For example, a 20-second call bills 30 seconds (₹2), a 45-second call bills one minute (₹4), and a 90-second call bills 90 seconds (₹6) - all plus GST. A month with 10,000 billable minutes, after this per-call rounding, costs ₹40,000 plus GST.",
+      "Alterity charges ₹5 per connected minute plus GST. There is no setup fee and no monthly minimum, and speech-to-text, the language model, the voice, telephony and analytics are bundled. Billing works in steps: a call of up to 30 seconds is billed as 30 seconds, a call longer than 30 seconds and up to 60 seconds is billed as one minute, and beyond one minute you pay per second. Any answered call counts as connected, including short pickups and answering machines. A 20-second call bills 30 seconds (₹2.50), a 45-second call bills one minute (₹5.00), and a 90-second call bills 90 seconds (₹7.50) - all plus GST. A month with 10,000 billable minutes costs ₹50,000 plus GST.",
   },
 
   {
     id: 'pricing-faq-8',
     question: 'How much does an AI voice calling agent cost per minute in India?',
     answer:
-      'Alterity bills ₹4 per connected minute plus GST, with no setup fee and no monthly minimum. A call up to 30 seconds bills as 30 seconds, 31 to 60 seconds bills as a full minute, and beyond that billing is per second.',
+      'Alterity bills ₹5 per connected minute plus GST, with no setup fee and no monthly minimum. A call up to 30 seconds bills as 30 seconds, 31 to 60 seconds bills as a full minute, and beyond that billing is per second.',
   },
 ]
 
