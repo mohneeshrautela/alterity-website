@@ -518,7 +518,7 @@ export const POSTS = [
       }
     ],
     "title": "How to Compare AI Voice Calling Prices in India",
-    "description": "Per minute, per call, per seat or platform fee: put two AI voice calling quotes on the same footing, with Alterity's ₹5 rate as the worked example.",
+    "description": "₹5 a connected minute plus GST, no setup fee or minimum. How AI calling pricing works per minute, per call or per seat, and how rounding changes the bill.",
     "datePublished": "2026-11-13",
     "byline": "Alterity team",
     "intro": [
