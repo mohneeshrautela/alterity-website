@@ -517,7 +517,7 @@ export const POSTS = [
         "title": "Voice AI pricing comparison"
       }
     ],
-    "title": "How to Compare AI Voice Calling Prices in India",
+    "title": "AI Calling Pricing in India: ₹5 a Connected Minute",
     "description": "₹5 a connected minute plus GST, no setup fee or minimum. How AI calling pricing works per minute, per call or per seat, and how rounding changes the bill.",
     "datePublished": "2026-11-13",
     "byline": "Alterity team",
