@@ -151,7 +151,7 @@ export const POSTS = [
       },
       {
         "to": "/blog/compare-ai-voice-calling-prices-india",
-        "title": "How to Compare AI Voice Calling Prices in India"
+        "title": "AI Calling Pricing in India: ₹5 a Connected Minute"
       },
       {
         "to": "/calculator",
@@ -433,7 +433,7 @@ export const POSTS = [
       },
       {
         "to": "/blog/compare-ai-voice-calling-prices-india",
-        "title": "How to Compare AI Voice Calling Prices in India"
+        "title": "AI Calling Pricing in India: ₹5 a Connected Minute"
       },
       {
         "to": "/calculator",
