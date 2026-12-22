@@ -6,8 +6,6 @@ import { Link } from 'react-router-dom'
 
 const WAVE_BAR_COUNT = 32
 
-const INDUSTRIES = ['Healthcare', 'Logistics', 'Fintech', 'Ecommerce', 'Hiring', 'Edtech']
-
 const CURVE_TEXT =
   "I got a notification saying my insurance policy is about to expire, and before I go ahead with the renewal I'd like to understand exactly what I'm paying for. Could you walk me through my current coverage, tell me whether anything has changed since I first bought the policy, explain if there are better plans available for someone with my profile, and let me know the easiest way to renew while making sure there's no gap in my coverage. "
 
@@ -131,46 +129,19 @@ function CurveMarquee() {
 
 export default function Hero() {
   const [isLoaded, setIsLoaded] = useState(false)
-  const [industryIndex, setIndustryIndex] = useState(0)
 
   useEffect(() => {
     const timer = setTimeout(() => setIsLoaded(true), 50)
     return () => clearTimeout(timer)
   }, [])
 
-  useEffect(() => {
-    const timer = setTimeout(() => {
-      setIndustryIndex((current) => (current + 1) % INDUSTRIES.length)
-    }, 2000)
-    return () => clearTimeout(timer)
-  }, [industryIndex])
-
   return (
     <section className="hero">
       <div className="hero__content">
         <div className="hero__heading">
           <h1 className="hero__heading-title">
-            <span className="hero__heading-muted">Voice AI Agents for </span>
-            <span className="hero__sr-only">{INDUSTRIES[industryIndex]}</span>
+            <span className="hero__heading-muted">AI Voice Agents for Business Calls in India</span>
           </h1>
-          <span className="hero__heading-rotate" aria-hidden="true">
-            &nbsp;
-            {INDUSTRIES.map((industry, index) => (
-              <motion.span
-                key={industry}
-                className="hero__heading-word"
-                initial={{ opacity: 0, y: -70 }}
-                transition={{ type: 'spring', stiffness: 90, damping: 16 }}
-                animate={
-                  industryIndex === index
-                    ? { y: 0, opacity: 1 }
-                    : { y: industryIndex > index ? -70 : 70, opacity: 0 }
-                }
-              >
-                {industry}
-              </motion.span>
-            ))}
-          </span>
         </div>
 
         <p className="hero__subheader">
